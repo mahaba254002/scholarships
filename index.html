@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Funded masters finder</title>
-<meta name="claude:search" content="A directory of fully funded master's scholarships for African applicants, grouped by region from Southeast Asia to Europe and Russia. Visitors filter by region and by whether applications are open now, in January or in February–March, search by name, and see a deadline timeline. It looks like a scholarship portal or study-abroad listings site with official links.">
+<meta name="claude:search" content="A directory of fully funded master's scholarships for African applicants, grouped by region from Southeast Asia to Europe and Russia. Visitors filter by region, country, funder type (government, university, foundation) and by whether applications are open now, in January or in February–March, search by name, and see a deadline timeline. It looks like a scholarship portal or study-abroad listings site with official links.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -40,6 +40,9 @@ h2{font:700 clamp(24px,3vw,34px)/1.1 Spectral,Georgia,serif;margin:0 0 6px}
 .today{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
 /* controls */
 .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0}
+select{font:16px Inter,sans-serif;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-left:6px}
+label{font-size:14px;color:var(--mute)}
+.c{font-size:14px;color:var(--mute)}
 input[type=search]{font:16px Inter,sans-serif;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px;flex:1 1 220px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 button.chip{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
@@ -95,6 +98,7 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
     <div class="chips" id="status"></div>
   </div>
   <div class="chips" id="regions"></div>
+  <div class="controls"><label>Country <select id="cty"></select></label><label>Funder <select id="typ"><option value="">All funders</option><option>Government</option><option>University</option><option>Foundation</option></select></label><span id="count" class="c"></span></div>
   <div id="out"></div>
 </div></main>
 
@@ -160,15 +164,43 @@ const S=[
 ["Europe","Leiden Excellence Scholarship (LExS)","Netherlands","https://www.universiteitleiden.nl","~1 Feb","2026-12-12","2027-02-01","open","Tuition waiver, up to full","CS, AI"],
 ["Europe","Heinrich Böll Foundation scholarship","Germany","https://www.boell.de","Deadline ~1 Mar; usually needs admission to a German university first","2027-01-15","2027-03-01","spring","€934/month, extras","Any"],
 ["Europe","World in Serbia","Serbia","https://www.mfa.gov.rs","Usually Mar–Apr","2027-03-01","2027-04-15","spring","Tuition, housing, stipend","Any"],
+["Southeast Asia","Albukhary International University (AIU) Scholarship","Malaysia","https://aiu.edu.my","Intakes usually open early in the year; check the admissions page","2027-01-05","2027-04-30","jan","Tuition, housing, meals, allowance (for students with financial need)","Postgraduate programmes incl. computing/business","University"],
+["Southeast Asia","Multimedia University (MMU) graduate research assistantship","Malaysia","https://www.mmu.edu.my","Year-round, through a supervisor's research grant",null,null,"open","Tuition waiver, monthly stipend","CS, IT, AI, cybersecurity","University"],
+["Southeast Asia","Universiti Teknologi PETRONAS Graduate Assistantship (GA)","Malaysia","https://www.utp.edu.my","Several intakes a year",null,null,"open","Tuition waiver, monthly allowance","Computing, engineering","University"],
+["Southeast Asia","Universiti Malaya Graduate Research Assistantship","Malaysia","https://www.um.edu.my","Year-round, apply with a supervisor",null,null,"open","Tuition, monthly stipend","CS, data science","University"],
+["Southeast Asia","UBD Graduate Scholarship","Brunei","https://ubd.edu.bn","Usually Jan–Mar","2027-01-10","2027-03-15","jan","Tuition, stipend, housing, flights","Master's by research incl. computing","University"],
+["Southeast Asia","Chulalongkorn Graduate Scholarship for ASEAN and non-ASEAN","Thailand","https://www.grad.chula.ac.th","Usually Feb–Apr","2027-02-01","2027-04-15","spring","Tuition, monthly stipend","Any","University"],
+["East Asia","University of Science & Technology (UST) scholarship","South Korea","https://ust.ac.kr","Spring round ~Mar–Apr",null,null,"later","Tuition, stipend at research institutes","CS, AI, engineering","University"],
+["East Asia","Seoul National University Global Scholarship","South Korea","https://en.snu.ac.kr","Admission rounds ~Mar–Apr",null,null,"later","Tuition, living stipend","Any","University"],
+["East Asia","Shanghai Government Scholarship","China","https://www.campuschina.org","Usually Jan–Apr via Shanghai universities","2027-01-10","2027-04-15","jan","Tuition, housing, stipend","Any","Government"],
+["East Asia","Honjo International Scholarship","Japan","https://www.hisf.or.jp","Usually Sep–Oct",null,null,"later","Monthly stipend","Any (enrolled/admitted in Japan)","Foundation"],
+["Middle East","King Saud University scholarship","Saudi Arabia","https://ksu.edu.sa","Through Study in Saudi, ~Jan–Apr","2027-01-05","2027-04-30","jan","Tuition, stipend, housing, flights","CS, engineering","University"],
+["Middle East","Koç University fully funded MS","Turkey","https://gsse.ku.edu.tr","Usually Feb–Mar for fall","2027-02-01","2027-03-31","spring","Tuition, monthly stipend, housing","CS, EE, data science","University"],
+["Middle East","Sabancı University graduate scholarship","Turkey","https://www.sabanciuniv.edu","Usually Feb–Apr","2027-02-01","2027-04-15","spring","Tuition, stipend","CS, data science","University"],
+["Middle East","Bilkent University fully funded MS","Turkey","https://www.bilkent.edu.tr","Usually Feb–Apr","2027-02-01","2027-04-15","spring","Tuition, stipend, housing","CS, EE","University"],
+["Europe","KAAD scholarship (for African students)","Germany","https://www.kaad.de","Through partner offices in Kenya; check current call",null,null,"later","Monthly stipend, insurance, travel","Any","Foundation"],
+["Europe","Konrad-Adenauer-Stiftung international scholarship","Germany","https://www.kas.de","Usually ~Jan 15 and Jul 15","2026-12-12","2027-01-15","open","€934/month, extras","Any","Foundation"],
+["Europe","Friedrich Ebert Stiftung scholarship","Germany","https://www.fes.de","Rolling with set selection dates",null,null,"open","€934/month, extras","Any","Foundation"],
+["Europe","Amsterdam Excellence Scholarship","Netherlands","https://www.uva.nl","~Jan 15","2026-12-12","2027-01-15","open","€25,000 for the year","CS, AI, data science","University"],
+["Europe","Utrecht Excellence Scholarship","Netherlands","https://www.uu.nl","~Feb 1","2026-12-12","2027-02-01","open","Tuition, living costs","CS, AI","University"],
+["Europe","TU Delft Justus & Louise van Effen Excellence","Netherlands","https://www.tudelft.nl","~Dec 1–Jan 15",null,null,"open","Tuition, €1,100/month","CS, engineering","University"],
+["Europe","Lund University Global Scholarship","Sweden","https://www.lunduniversity.lu.se","~Feb 1","2026-12-12","2027-02-01","open","Tuition, partial or full","CS, AI","University"],
+["Europe","Uppsala University IPK scholarship","Sweden","https://www.uu.se","~Feb 1","2026-12-12","2027-02-01","open","Tuition waiver","CS, data science","University"],
+["Europe","University of Bologna study grants","Italy","https://www.unibo.it","Usually Feb–Mar","2027-01-20","2027-03-15","spring","€11,000 per year, tuition waiver","CS, AI","University"],
+["Europe","University of Padua international excellence","Italy","https://www.unipd.it","Usually Jan–Mar","2027-01-10","2027-03-15","jan","€8,000 per year, tuition waiver","CS, data science","University"],
+["Europe","Paris-Saclay International Master's Scholarship","France","https://www.universite-paris-saclay.fr","Usually Jan–Mar","2026-12-12","2027-03-01","open","€10,000 per year, travel","CS, AI, data science","University"],
+["Europe","Aalto University scholarship","Finland","https://www.aalto.fi","Application ~Jan","2026-12-12","2027-01-15","open","Tuition, plus living grant for top tier","CS, ML, data science","University"],
+["Russia & Central Asia","Open Doors Olympiad (Russia)","Russia","https://od.globaluni.ru","Usually Oct–Jan","2026-12-12","2027-01-15","open","Free tuition through the government quota","CS, IT","Government"],
 ["Russia & Central Asia","Russian Government Quota","Russia","https://education-in-russia.com","Usually open; closes ~Jan–Feb","2026-12-12","2027-02-15","open","Tuition, dormitory, small stipend","Any"],
 ["Russia & Central Asia","Nazarbayev University graduate scholarship","Kazakhstan","https://nu.edu.kz","Usually Jan–Mar","2027-01-05","2027-03-15","jan","Tuition, stipend","CS, engineering"]
-].map(r=>({reg:r[0],name:r[1],cty:r[2],url:r[3],win:r[4],s:r[5],e:r[6],st:r[7],cov:r[8],fld:r[9]}));
+].map(r=>({reg:r[0],name:r[1],cty:r[2],url:r[3],win:r[4],s:r[5],e:r[6],st:r[7],cov:r[8],fld:r[9],
+ typ:r[10]||(/Foundation|Böll/.test(r[1])?"Foundation":/Universit|KAUST|MBZUAI|HBKU|ETH|EPFL|AIT|KAIST|Leiden|Tartu|Nazarbayev|Khalifa|assistantship|Research Training|waiver|Holland/i.test(r[1])?"University":"Government")}));
 
 const REG=["All","Southeast Asia","East Asia","Middle East","Australia & NZ","Europe","Russia & Central Asia"];
 const STA=[["all","All"],["open","Open now"],["jan","Opens by Jan"],["spring","Opens Feb–Mar"],["later","Later in 2027"]];
 const LBL={open:"Open now",jan:"Opens by 31 Jan",spring:"Opens Feb–Mar",later:"Later in 2027"};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let st={reg:"All",sta:"all",q:""};
+let st={reg:"All",sta:"all",q:"",cty:"",typ:""};
 try{Object.assign(st,JSON.parse(localStorage.getItem("fmf")||"{}"))}catch(e){}
 
 const d=x=>{const[a,b,c]=x.split("-").map(Number);return new Date(a,b-1,c)};
@@ -196,16 +228,24 @@ function chips(){
  document.getElementById("status").innerHTML=STA.map(([v,l])=>chip("sta",v,l,st.sta===v)).join("");
  document.getElementById("regions").innerHTML=REG.map(r=>chip("reg",r,r,st.reg===r)).join("");
 }
+const cSel=document.getElementById("cty"),tSel=document.getElementById("typ");
+cSel.addEventListener("change",()=>{st.cty=cSel.value;render()});
+tSel.addEventListener("change",()=>{st.typ=tSel.value;render()});
 function render(){
  chips();
  try{localStorage.setItem("fmf",JSON.stringify(st))}catch(e){}
  const q=st.q.toLowerCase();
- const f=S.filter(x=>(st.reg==="All"||x.reg===st.reg)&&(st.sta==="all"||x.st===st.sta)&&(!q||(x.name+x.cty+x.fld+x.reg).toLowerCase().includes(q)));
+ const cs=[...new Set(S.filter(x=>st.reg==="All"||x.reg===st.reg).map(x=>x.cty))].sort();
+ if(st.cty&&!cs.includes(st.cty))st.cty="";
+ cSel.innerHTML='<option value="">All countries</option>'+cs.map(c=>`<option${c===st.cty?" selected":""}>${esc(c)}</option>`).join("");
+ tSel.value=st.typ;
+ const f=S.filter(x=>(st.reg==="All"||x.reg===st.reg)&&(st.sta==="all"||x.st===st.sta)&&(!st.cty||x.cty===st.cty)&&(!st.typ||x.typ===st.typ)&&(!q||(x.name+x.cty+x.fld+x.reg+x.typ).toLowerCase().includes(q)));
+ document.getElementById("count").textContent=`Showing ${f.length} of ${S.length}`;
  const regs=REG.slice(1).filter(r=>f.some(x=>x.reg===r));
  document.getElementById("out").innerHTML=regs.length?regs.map(r=>{
   const it=f.filter(x=>x.reg===r).sort((a,b)=>"ojsl".indexOf(a.st[0])-"ojsl".indexOf(b.st[0]));
   return `<section class="region"><h2>${esc(r)}</h2><p>${it.length} scholarship${it.length>1?"s":""} in ${[...new Set(it.map(x=>x.cty))].map(esc).join(", ")}</p><div class="grid">${it.map(x=>`
-   <article class="card"><span class="tag ${x.st}">${LBL[x.st]}</span><h4>${esc(x.name)}</h4><div class="c">${esc(x.cty)}</div>
+   <article class="card"><span class="tag ${x.st}">${LBL[x.st]}</span><h4>${esc(x.name)}</h4><div class="c">${esc(x.cty)} · ${esc(x.typ)}</div>
    <dl><dt>When</dt><dd>${esc(x.win)}</dd><dt>Covers</dt><dd>${esc(x.cov)}</dd><dt>Fields</dt><dd>${esc(x.fld)}</dd></dl>
    <a class="go" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.url.replace(/^https?:\/\//,"").replace(/\/$/,""))} ↗</a></article>`).join("")}</div></section>`}).join("")
   :`<div class="empty">Nothing matches these filters. Try a broader region or clear the search.</div>`;
