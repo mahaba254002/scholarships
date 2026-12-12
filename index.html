@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funded masters finder</title>
+<meta name="claude:search" content="A directory of fully funded master's scholarships for African applicants, grouped by region from Southeast Asia to Europe and Russia. Visitors filter by region and by whether applications are open now or open in January, search by name, and see a deadline timeline. It looks like a scholarship portal or study-abroad listings site with official links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#5c5f6a,#9da0b3);--line:light-dark(#dfe1e6,#2a2c3d);--blue:light-dark(#1d2bd8,#8d96ff);--panel:light-dark(#f3f4f7,#161828);--red:light-dark(#c4281c,#ff7a6e);--amber:light-dark(#9a5b00,#f2b350)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);flex-wrap:wrap}
+nav b{font:700 20px Spectral,Georgia,serif}
+nav .scroll{display:flex;gap:16px;font-size:14px}
+nav .scroll a{text-decoration:none;color:var(--ink)}
+h1{font:700 clamp(32px,5vw,52px)/1.05 Spectral,Georgia,serif;margin:0 0 12px}
+h2{font:700 clamp(24px,3vw,34px)/1.1 Spectral,Georgia,serif;margin:0 0 6px}
+.lede{font-size:17px;max-width:62ch;color:var(--mute);margin:0 0 24px}
+.stats{display:flex;gap:clamp(20px,4vw,48px);flex-wrap:wrap;margin-bottom:28px}
+.stats div{font-size:14px;color:var(--mute)}
+.stats strong{display:block;font:700 40px/1 Spectral,serif;color:var(--ink)}
+.stats .hot strong{color:var(--red)}
+/* timeline */
+.tl{background:var(--panel);border-radius:14px;padding:20px clamp(14px,2vw,24px)}
+.tl h3{margin:0 0 4px;font-size:16px}
+.tl p{margin:0 0 14px;font-size:14px;color:var(--mute)}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:8px;position:relative}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:10px;align-items:center;font-size:14px;padding:3px 0}
+.row span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{position:relative;height:18px;background:light-dark(#fff,#0d0e18);border-radius:9px}
+.bar{position:absolute;top:0;height:18px;border-radius:9px;background:var(--blue);opacity:.85}
+.bar.soon{background:var(--red)}
+.today{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+/* controls */
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0}
+input[type=search]{font:16px Inter,sans-serif;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px;flex:1 1 220px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+button.chip{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+/* cards */
+section.region{margin-top:36px}
+section.region>p{margin:0 0 14px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.card h4{margin:0;font:700 19px/1.2 Spectral,serif}
+.card .c{font-size:14px;color:var(--mute)}
+.tag{display:inline-block;font:600 13px Inter;padding:3px 10px;border-radius:12px;width:fit-content}
+.tag.open{background:light-dark(#fde4e1,#3a1714);color:var(--red)}
+.tag.jan{background:light-dark(#e3e6ff,#1b1f4a);color:var(--blue)}
+.tag.later{background:var(--panel);color:var(--mute)}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:14px}
+dt{color:var(--mute)}dd{margin:0}
+.card a.go{margin-top:auto;font-weight:600;overflow-wrap:anywhere;text-decoration:none;padding-top:6px}
+.card a.go:hover{text-decoration:underline}
+.empty{padding:40px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:12px}
+.tips{background:var(--panel)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.cols h3{margin:0 0 6px;font-size:17px}
+.cols ul{margin:0;padding-left:18px}
+.warn{border-left:4px solid var(--red);padding:12px 16px;background:var(--bg);border-radius:4px;margin-top:24px;font-size:15px}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:no-preference){.card{transition:border-color .15s}.card:hover{border-color:var(--blue)}}
+</style>
+</head>
+<body>
+<nav>
+  <b>Funded Masters Finder</b>
+  <div class="scroll"><a href="#timeline">Timeline</a><a href="#list">Scholarships</a><a href="#prepare">Prepare</a></div>
+</nav>
+
+<header class="band"><div class="wrap">
+  <h1>Fully funded master's scholarships, open or opening by 31 January 2027</h1>
+  <p class="lede">Programmes outside Africa that accept Kenyan applicants, grouped by region from Southeast Asia to Europe and Russia. Every link goes to the official government or university site.</p>
+  <div class="stats" id="stats"></div>
+  <div class="tl" id="timeline">
+    <h3>Deadline timeline, 12 Dec 2026 to 28 Feb 2027</h3>
+    <p>Red bars close within 30 days. The black line marks today. Dates come from past cycles and are approximate, so check each official page.</p>
+    <div class="axis" id="axis"></div>
+    <div id="rows"></div>
+  </div>
+</div></header>
+
+<main class="band" id="list" style="padding-top:0"><div class="wrap">
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search a scholarship, country or field">
+    <div class="chips" id="status"></div>
+  </div>
+  <div class="chips" id="regions"></div>
+  <div id="out"></div>
+</div></main>
+
+<section class="band tips" id="prepare"><div class="wrap">
+  <h2>Get these ready before you apply</h2>
+  <p class="lede">Most of these applications ask for the same core documents.</p>
+  <div class="cols">
+    <div><h3>Documents</h3><ul><li>Degree certificate and transcript, certified</li><li>Passport valid for at least 18 months</li><li>Europass CV for EU programmes</li><li>Portfolio and GitHub link</li></ul></div>
+    <div><h3>Letters</h3><ul><li>2–3 academic references</li><li>Statement of purpose tailored to each programme</li><li>Medium-of-instruction letter (may waive IELTS)</li></ul></div>
+    <div><h3>Apply in this order</h3><ul><li>Mid December: ETH, EPFL, MBZUAI</li><li>Early January: Erasmus Mundus, Eiffel</li><li>15 January: KAUST, Hungary, Sweden</li><li>Late January: Türkiye, CSC, Russia, Brunei</li></ul></div>
+  </div>
+  <div class="warn"><strong>Scam check.</strong> A genuine scholarship never asks you to pay an agent. Apply only on official sites (.gov, .edu, .ac or the programme's own domain). Treat any "guaranteed scholarship" offer on WhatsApp or Telegram as a scam.</div>
+</div></section>
+
+<footer class="band" style="padding-block:20px"><div class="wrap">Deadlines are estimated from previous cycles and change every year, so confirm on the official page before you apply. Last compiled December 2026.</div></footer>
+
+<script>
+{
+const S=[
+// region, name, country, url, window text, start, end(ISO approx), status, covers, field
+["Southeast Asia","Brunei Darussalam Government Scholarship","Brunei","https://www.mfa.gov.bn","Jan–Feb, nominated via Kenya's Ministry of Foreign Affairs","2026-12-12","2027-02-15","jan","Tuition, stipend, housing, flights","UBD / UTB computing"],
+["Southeast Asia","Malaysia International Scholarship (MIS)","Malaysia","https://biasiswa.mohe.gov.my/INTER/","Usually Mar–May; check whether Kenya is eligible this year",null,null,"later","Tuition, allowance","Any"],
+["Southeast Asia","University research assistantships","Malaysia","https://www.um.edu.my","Year-round, by contacting supervisors (UM, UTM, UPM, USM, UKM)",null,null,"open","Tuition, monthly stipend from research grants","Research master's"],
+["Southeast Asia","KNB Scholarship","Indonesia","https://knb.kemdikbud.go.id","Usually Feb–Mar",null,null,"later","Tuition, living, flights, language year","Any"],
+["Southeast Asia","TICA Thailand International Postgraduate Programme","Thailand","https://tica-thaigov.mfa.go.th","Early in the year",null,null,"jan","Tuition, living, flights","Development-related"],
+["Southeast Asia","AIT Fellowships","Thailand","https://ait.ac.th","Several intakes each year",null,null,"open","Tuition (full or partial)","CS, AI, data science"],
+["East Asia","MEXT, university recommendation track","Japan","https://www.studyinjapan.go.jp","Each university sets its own dates, often Nov–Feb",null,null,"open","Tuition, ¥144k/month, flights","Any"],
+["East Asia","MEXT, embassy track","Japan","https://www.ke.emb-japan.go.jp","Usually Apr–May",null,null,"later","Full","Any"],
+["East Asia","JICA ABE Initiative","Japan","https://www.jica.go.jp","Announced through JICA Kenya",null,null,"later","Full, plus internship","Engineering, ICT"],
+["East Asia","Global Korea Scholarship (GKS)","South Korea","https://www.studyinkorea.go.kr","Embassy track Feb–Mar",null,null,"later","Full, plus Korean language year","Any"],
+["East Asia","KAIST international admission","South Korea","https://admission.kaist.ac.kr","Several rounds; check the current round",null,null,"open","Tuition waiver, stipend","CS, AI"],
+["East Asia","Chinese Government Scholarship (CSC)","China","https://www.campuschina.org","Opens Dec–Jan; university deadlines Jan–Apr","2026-12-20","2027-03-31","jan","Tuition, housing, stipend, insurance","Any"],
+["East Asia","Taiwan university scholarships (NTU, NTHU, NYCU)","Taiwan","https://www.ntu.edu.tw","Usually Feb–Mar",null,null,"later","Tuition, stipend","CS, EE"],
+["Middle East","KAUST Fellowship","Saudi Arabia","https://admissions.kaust.edu.sa","Rolling; priority deadline ~15 Jan","2026-12-12","2027-01-15","open","Tuition, stipend, housing, medical","CS, AI, EE"],
+["Middle East","Study in Saudi","Saudi Arabia","https://studyinsaudi.moe.gov.sa","Opens ~Jan","2027-01-05","2027-04-30","jan","Tuition, stipend, housing, flights","Any"],
+["Middle East","MBZUAI MSc","UAE","https://mbzuai.ac.ae","Deadline ~15 Dec, later round possible","2026-12-12","2026-12-15","open","Full tuition, stipend, housing","ML, CV, NLP, robotics"],
+["Middle East","Khalifa University graduate scholarship","UAE","https://www.ku.ac.ae","Usually Jan–Mar","2027-01-01","2027-03-15","jan","Tuition, stipend","CS, engineering"],
+["Middle East","Hamad Bin Khalifa University (HBKU)","Qatar","https://www.hbku.edu.qa","Usually Jan–Feb","2026-12-12","2027-02-01","open","Tuition, stipend","CS, data science"],
+["Middle East","Türkiye Burslari","Turkey","https://www.turkiyeburslari.gov.tr","~10 Jan to 20 Feb","2027-01-10","2027-02-20","jan","Tuition, stipend, housing, flights, language year","Any"],
+["Australia & NZ","Australia Awards Africa","Australia","https://australiaawardsafrica.org","Usually opens Feb",null,null,"later","Full","Development priority fields"],
+["Australia & NZ","Research Training Program (RTP)","Australia","https://www.unimelb.edu.au","University rounds, often Oct–Mar",null,null,"open","Tuition, stipend","Research master's"],
+["Australia & NZ","Manaaki New Zealand Scholarships","New Zealand","https://www.nzscholarships.govt.nz","Usually Feb–Mar; check eligible countries",null,null,"later","Full","Any"],
+["Europe","Erasmus Mundus Joint Masters","EU, several countries","https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en","Programme deadlines Dec–Jan","2026-12-12","2027-01-15","open","Tuition, €1,400/month, travel","Many CS, AI, cyber, data"],
+["Europe","ETH Zurich ESOP","Switzerland","https://ethz.ch","~15 Dec","2026-12-12","2026-12-15","open","Tuition plus CHF 12k per semester","CS, data science"],
+["Europe","EPFL Excellence Fellowship","Switzerland","https://www.epfl.ch","~15 Dec","2026-12-12","2026-12-15","open","Tuition plus CHF 10k per semester","CS, data science"],
+["Europe","Stipendium Hungaricum","Hungary","https://stipendiumhungaricum.hu","Deadline ~mid Jan","2026-12-12","2027-01-15","open","Tuition, stipend, housing, insurance","Any"],
+["Europe","Swedish Institute Scholarships (SISGP)","Sweden","https://si.se/en","University application ~15 Jan, SI application Feb","2026-12-12","2027-01-15","open","Tuition, SEK 12k/month, travel","Any"],
+["Europe","Eiffel Excellence Scholarship","France","https://www.campusfrance.org","University deadline ~early Jan","2026-12-12","2027-01-08","open","€1,181/month, travel, insurance","Engineering, CS"],
+["Europe","DAAD scholarships","Germany","https://www.daad.de/en/","Varies by programme",null,null,"open","Tuition, €934/month, insurance, travel","Development-related"],
+["Europe","VLIR-UOS","Belgium","https://www.vliruos.be","Usually Feb",null,null,"jan","Full","Development-related"],
+["Europe","Holland High Potential and university scholarships","Netherlands","https://www.studyinnl.org","~1 Feb","2026-12-12","2027-02-01","open","Partial to full","CS, AI"],
+["Europe","MAECI Italian Government Scholarship","Italy","https://studyinitaly.esteri.it","Usually Feb–Mar",null,null,"later","Monthly allowance, tuition waiver","Any"],
+["Europe","Romanian Government Scholarship","Romania","https://www.studyinromania.gov.ro","Usually Feb–Mar",null,null,"later","Tuition, stipend, housing","Any"],
+["Europe","NAWA scholarships","Poland","https://nawa.gov.pl","Varies; check whether Kenya is listed",null,null,"later","Tuition, stipend","Engineering, ICT"],
+["Europe","Commonwealth Master's Scholarships","UK","https://cscuk.fcdo.gov.uk","Usually Oct–Dec; may have closed",null,null,"later","Full","Development priority"],
+["Europe","Chevening","UK","https://www.chevening.org","Closed; reopens ~Aug 2027",null,null,"later","Full","Any"],
+["Europe","Finland and Norway university waivers","Finland / Norway","https://www.studyinfinland.fi","Application ~Jan","2027-01-02","2027-01-20","jan","Tuition waiver; Norway public universities are tuition-free","CS"],
+["Russia & Central Asia","Russian Government Quota","Russia","https://education-in-russia.com","Usually open; closes ~Jan–Feb","2026-12-12","2027-02-15","open","Tuition, dormitory, small stipend","Any"],
+["Russia & Central Asia","Nazarbayev University graduate scholarship","Kazakhstan","https://nu.edu.kz","Usually Jan–Mar","2027-01-05","2027-03-15","jan","Tuition, stipend","CS, engineering"]
+].map(r=>({reg:r[0],name:r[1],cty:r[2],url:r[3],win:r[4],s:r[5],e:r[6],st:r[7],cov:r[8],fld:r[9]}));
+
+const REG=["All","Southeast Asia","East Asia","Middle East","Australia & NZ","Europe","Russia & Central Asia"];
+const STA=[["all","All"],["open","Open now"],["jan","Opens by Jan"],["later","Later in 2027"]];
+const LBL={open:"Open now",jan:"Opens by 31 Jan",later:"Later in 2027"};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let st={reg:"All",sta:"all",q:""};
+try{Object.assign(st,JSON.parse(localStorage.getItem("fmf")||"{}"))}catch(e){}
+
+const d=x=>{const[a,b,c]=x.split("-").map(Number);return new Date(a,b-1,c)};
+const t0=d("2026-12-12"),t1=d("2027-02-28"),span=t1-t0;
+const now=new Date();now.setHours(0,0,0,0);
+const pct=x=>Math.max(0,Math.min(100,(x-t0)/span*100));
+
+// stats
+const n=k=>S.filter(x=>x.st===k).length;
+const soon=S.filter(x=>x.e&&d(x.e)>=now&&(d(x.e)-now)/864e5<=30).length;
+document.getElementById("stats").innerHTML=
+ `<div class="hot"><strong>${soon}</strong>close within 30 days</div><div><strong>${n("open")}</strong>open now</div><div><strong>${n("jan")}</strong>open by 31 January</div><div><strong>${S.length}</strong>listed in total</div>`;
+
+// timeline
+document.getElementById("axis").innerHTML=["12 Dec","1 Jan","15 Jan","1 Feb","28 Feb"].map(x=>`<span>${x}</span>`).join("");
+const tl=S.filter(x=>x.e).sort((a,b)=>d(a.e)-d(b.e));
+const tpos=pct(now);
+document.getElementById("rows").innerHTML=tl.map(x=>{
+ const a=pct(d(x.s)),b=pct(d(x.e)),hot=d(x.e)>=now&&(d(x.e)-now)/864e5<=30;
+ return `<div class="row"><span title="${esc(x.name)}">${esc(x.name.replace(/ \(.*\)/,""))}</span><div class="track"><div class="bar${hot?" soon":""}" style="left:${a}%;width:${Math.max(1.5,b-a)}%"></div>${tpos>0&&tpos<100?`<div class="today" style="left:${tpos}%"></div>`:""}</div></div>`}).join("");
+
+// chips
+const chip=(id,val,lab,on)=>`<button class="chip" data-g="${id}" data-v="${esc(val)}" aria-pressed="${on}">${esc(lab)}</button>`;
+function chips(){
+ document.getElementById("status").innerHTML=STA.map(([v,l])=>chip("sta",v,l,st.sta===v)).join("");
+ document.getElementById("regions").innerHTML=REG.map(r=>chip("reg",r,r,st.reg===r)).join("");
+}
+function render(){
+ chips();
+ try{localStorage.setItem("fmf",JSON.stringify(st))}catch(e){}
+ const q=st.q.toLowerCase();
+ const f=S.filter(x=>(st.reg==="All"||x.reg===st.reg)&&(st.sta==="all"||x.st===st.sta)&&(!q||(x.name+x.cty+x.fld+x.reg).toLowerCase().includes(q)));
+ const regs=REG.slice(1).filter(r=>f.some(x=>x.reg===r));
+ document.getElementById("out").innerHTML=regs.length?regs.map(r=>{
+  const it=f.filter(x=>x.reg===r).sort((a,b)=>"ojl".indexOf(a.st[0])-"ojl".indexOf(b.st[0]));
+  return `<section class="region"><h2>${esc(r)}</h2><p>${it.length} scholarship${it.length>1?"s":""} in ${[...new Set(it.map(x=>x.cty))].map(esc).join(", ")}</p><div class="grid">${it.map(x=>`
+   <article class="card"><span class="tag ${x.st}">${LBL[x.st]}</span><h4>${esc(x.name)}</h4><div class="c">${esc(x.cty)}</div>
+   <dl><dt>When</dt><dd>${esc(x.win)}</dd><dt>Covers</dt><dd>${esc(x.cov)}</dd><dt>Fields</dt><dd>${esc(x.fld)}</dd></dl>
+   <a class="go" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.url.replace(/^https?:\/\//,"").replace(/\/$/,""))} ↗</a></article>`).join("")}</div></section>`}).join("")
+  :`<div class="empty">Nothing matches these filters. Try a broader region or clear the search.</div>`;
+}
+document.addEventListener("click",e=>{const b=e.target.closest("button.chip");if(!b)return;st[b.dataset.g]=b.dataset.v;render()});
+const qi=document.getElementById("q");qi.value=st.q;
+qi.addEventListener("input",()=>{st.q=qi.value;render()});
+render();
+}
+</script>
+</body>
+</html>
