@@ -1,0 +1,38 @@
+name: Scholarship email alerts
+
+# Opens a GitHub issue that mentions the repository owner, so GitHub emails them.
+# Daily at 07:00 Nairobi time. Mondays send a digest of the next 30 days.
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "digest = everything in the next 30 days; daily = only today's reminder days"
+        type: choice
+        options: [digest, daily]
+        default: digest
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the alert
+        run: node .github/scripts/alerts.js
+        env:
+          MODE: ${{ inputs.mode }}
+          NOTIFY_USER: ${{ github.repository_owner }}
+      - name: Send it as an issue
+        if: hashFiles('alert-title.txt') != ''
+        run: |
+          gh label create alert --color B60205 --description "Scholarship deadline alert" --force
+          gh issue create --title "$(cat alert-title.txt)" --body-file alert-body.md --label alert --assignee "$OWNER"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
