@@ -3,9 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Funded masters finder</title>
-<meta name="claude:search" content="A directory of fully funded master's scholarships for African applicants, grouped by region from Southeast Asia to Europe and Russia. Visitors filter by region, country, funder type (government, university, foundation) and by whether applications are open now, in January or in February–March, search by name, and see a deadline timeline. It looks like a scholarship portal or study-abroad listings site with official links.">
+<title>Fully funded master's scholarships for Kenyan and African students, 2027 intake</title>
+<meta name="description" content="124 fully funded master's scholarships that accept Kenyan applicants for 2027: deadlines, what each covers, English test rules and official links. Filter by region, country, funder and status.">
+<link rel="canonical" href="https://mahaba254002.github.io/scholarships/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Funded Masters Finder: fully funded master's scholarships, 2027 intake">
+<meta property="og:description" content="Deadlines, coverage, English test rules and official links for 124 scholarships open to Kenyan and other African applicants.">
+<meta property="og:url" content="https://mahaba254002.github.io/scholarships/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1d2bd8">
+<meta name="claude:search" content="A directory of fully funded master's scholarships for African applicants, grouped by region across the Middle East, Asia, Africa, Europe, the UK and North America. Visitors filter by region, country, funder type (government, university, foundation) and by whether applications are open now, opening soon or closed, search by name, and see a deadline timeline. It looks like a scholarship portal or study-abroad listings site with official links.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#5c5f6a,#9da0b3);--line:light-dark(#dfe1e6,#2a2c3d);--blue:light-dark(#1d2bd8,#8d96ff);--panel:light-dark(#f3f4f7,#161828);--red:light-dark(#c4281c,#ff7a6e);--amber:light-dark(#9a5b00,#f2b350)}
@@ -32,7 +41,8 @@ h2{font:700 clamp(24px,3vw,34px)/1.1 Spectral,Georgia,serif;margin:0 0 6px}
 .tl h3{margin:0 0 4px;font-size:16px}
 .tl p{margin:0 0 14px;font-size:14px;color:var(--mute)}
 .axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:8px;position:relative}
-.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:10px;align-items:center;font-size:14px;padding:3px 0}
+.row em{font-style:normal;font-size:13px;color:var(--mute);white-space:nowrap}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:14px;padding:3px 0}
 .row span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .track{position:relative;height:18px;background:light-dark(#fff,#0d0e18);border-radius:9px}
 .bar{position:absolute;top:0;height:18px;border-radius:9px;background:var(--blue);opacity:.85}
@@ -53,13 +63,14 @@ section.region{margin-top:36px}
 section.region>p{margin:0 0 14px;color:var(--mute)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
 .card{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
-.card h4{margin:0;font:700 19px/1.2 Spectral,serif}
+.card h3{margin:0;font:700 19px/1.2 Spectral,serif}
 .card .c{font-size:14px;color:var(--mute)}
 .tag{display:inline-block;font:600 13px Inter;padding:3px 10px;border-radius:12px;width:fit-content}
 .tag.open{background:light-dark(#fde4e1,#3a1714);color:var(--red)}
-.tag.jan{background:light-dark(#e3e6ff,#1b1f4a);color:var(--blue)}
-.tag.spring{background:light-dark(#fff1d6,#33250a);color:var(--amber)}
-.tag.later{background:var(--panel);color:var(--mute)}
+.tag.soon{background:light-dark(#e3e6ff,#1b1f4a);color:var(--blue)}
+.tag.no{background:light-dark(#fff1d6,#33250a);color:var(--amber)}
+.tag.later,.tag.closed{background:var(--panel);color:var(--mute)}
+.src{font-size:13px;color:var(--mute)}.src.y{color:light-dark(#17703a,#6fd596)}.src.y::before{content:"✓ "}
 dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:14px}
 dt{color:var(--mute)}dd{margin:0}
 .card a.go{margin-top:auto;font-weight:600;overflow-wrap:anywhere;text-decoration:none;padding-top:6px}
@@ -81,13 +92,13 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
 </nav>
 
 <header class="band"><div class="wrap">
-  <h1>Fully funded master's scholarships, open or opening by 31 March 2027</h1>
-  <p class="lede">Programmes outside Africa that accept Kenyan applicants, grouped by region from Southeast Asia to Europe and Russia. Every link goes to the official government or university site.</p>
+  <h1>Fully funded master's scholarships for the 2027 intake</h1>
+  <p class="lede">Programmes that accept Kenyan applicants, grouped by region, with what each covers, its English test rule and its deadline. Every link goes to the official government, university or foundation site.</p>
   <div class="stats" id="stats"></div>
   <div class="tl" id="timeline">
-    <h3>Deadline timeline, 12 Dec 2026 to 31 Mar 2027</h3>
-    <p>Red bars close within 30 days. The black line marks today. Dates come from past cycles and are approximate, so check each official page.</p>
-    <div class="axis" id="axis"></div>
+    <h3 id="tlh">Deadlines in the next 16 weeks</h3>
+    <p>Red bars close within 30 days. Each card says whether its dates were checked on the official page or estimated from a past cycle.</p>
+    <div class="row"><span></span><div class="axis" id="axis"></div><em></em></div>
     <div id="rows"></div>
   </div>
 </div></header>
@@ -107,120 +118,186 @@ footer{font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
   <p class="lede">Most of these applications ask for the same core documents.</p>
   <div class="cols">
     <div><h3>Documents</h3><ul><li>Degree certificate and transcript, certified</li><li>Passport valid for at least 18 months</li><li>Europass CV for EU programmes</li><li>Portfolio and GitHub link</li></ul></div>
-    <div><h3>Letters</h3><ul><li>2–3 academic references</li><li>Statement of purpose tailored to each programme</li><li>Medium-of-instruction letter (may waive IELTS)</li></ul></div>
-    <div><h3>Apply in this order</h3><ul><li>Mid December: ETH, EPFL, MBZUAI</li><li>Early January: Erasmus Mundus, Eiffel</li><li>15 January: KAUST, Hungary, Sweden</li><li>Late January: Türkiye, CSC, Russia, Brunei</li><li>February–March: GKS, KNB, Australia Awards, Ireland, Denmark, Italy</li></ul></div>
+    <div><h3>Letters</h3><ul><li>2–3 academic references</li><li>Statement of purpose tailored to each programme</li><li>Medium-of-instruction letter (accepted by some, such as MAIA and Malaysia's MIS)</li><li>IELTS Academic or TOEFL for the rest; KAUST, EDISS and CMU-Africa do not accept the letter</li></ul></div>
+    <div><h3>Apply in this order</h3><ul><li>By 7 January: KAUST, Oxford courses, CYBERSURE</li><li>By 19 January: EDISS, IMLEX, CMU-Africa, Hungary, DEAI, Simon Fraser</li><li>By end of February: AISS, HBKU, Maastricht, MAIA, Türkiye Bursları, GKS, Qatar University</li><li>March–April: AIMS AI for Science, TaiwanICDF, Mandela Rhodes, AUC, Malaysia MIS</li></ul></div>
   </div>
   <div class="warn"><strong>Scam check.</strong> A genuine scholarship never asks you to pay an agent. Apply only on official sites (.gov, .edu, .ac or the programme's own domain). Treat any "guaranteed scholarship" offer on WhatsApp or Telegram as a scam.</div>
 </div></section>
 
-<footer class="band" style="padding-block:20px"><div class="wrap">Deadlines are estimated from previous cycles and change every year, so confirm on the official page before you apply. Last compiled December 2026.</div></footer>
+<footer class="band" style="padding-block:20px"><div class="wrap">Entries marked as checked were read on the funder's own page on 25 December 2026; the rest are estimated from previous cycles. Deadlines change every year, so confirm on the official page before you apply.</div></footer>
 
 <script>
 {
 const S=[
-// region, name, country, url, window text, start, end(ISO approx), status, covers, field
-["Southeast Asia","Brunei Darussalam Government Scholarship","Brunei","https://www.mfa.gov.bn","Jan–Feb, nominated via Kenya's Ministry of Foreign Affairs","2026-12-12","2027-02-15","jan","Tuition, stipend, housing, flights","UBD / UTB computing"],
-["Southeast Asia","Malaysia International Scholarship (MIS)","Malaysia","https://biasiswa.mohe.gov.my/INTER/","Usually Mar–May; check whether Kenya is eligible this year",null,null,"later","Tuition, allowance","Any"],
-["Southeast Asia","University research assistantships","Malaysia","https://www.um.edu.my","Year-round, by contacting supervisors (UM, UTM, UPM, USM, UKM)",null,null,"open","Tuition, monthly stipend from research grants","Research master's"],
-["Southeast Asia","KNB Scholarship","Indonesia","https://knb.kemdikbud.go.id","Usually Feb–Mar","2027-02-01","2027-03-31","spring","Tuition, living, flights, language year","Any"],
-["Southeast Asia","TICA Thailand International Postgraduate Programme","Thailand","https://tica-thaigov.mfa.go.th","Early in the year",null,null,"jan","Tuition, living, flights","Development-related"],
-["Southeast Asia","AIT Fellowships","Thailand","https://ait.ac.th","Several intakes each year",null,null,"open","Tuition (full or partial)","CS, AI, data science"],
-["East Asia","MEXT, university recommendation track","Japan","https://www.studyinjapan.go.jp","Each university sets its own dates, often Nov–Feb",null,null,"open","Tuition, ¥144k/month, flights","Any"],
-["East Asia","MEXT, embassy track","Japan","https://www.ke.emb-japan.go.jp","Usually Apr–May",null,null,"later","Full","Any"],
-["East Asia","JICA ABE Initiative","Japan","https://www.jica.go.jp","Announced through JICA Kenya",null,null,"later","Full, plus internship","Engineering, ICT"],
-["East Asia","Global Korea Scholarship (GKS)","South Korea","https://www.studyinkorea.go.kr","Embassy track Feb–Mar","2027-02-10","2027-03-15","spring","Full, plus Korean language year","Any"],
-["East Asia","KAIST international admission","South Korea","https://admission.kaist.ac.kr","Several rounds; check the current round",null,null,"open","Tuition waiver, stipend","CS, AI"],
-["East Asia","Chinese Government Scholarship (CSC)","China","https://www.campuschina.org","Opens Dec–Jan; university deadlines Jan–Apr","2026-12-20","2027-03-31","jan","Tuition, housing, stipend, insurance","Any"],
-["East Asia","Taiwan university scholarships (NTU, NTHU, NYCU)","Taiwan","https://www.ntu.edu.tw","Usually Feb–Mar","2027-02-01","2027-03-15","spring","Tuition, stipend","CS, EE"],
-["Middle East","KAUST Fellowship","Saudi Arabia","https://admissions.kaust.edu.sa","Rolling; priority deadline ~15 Jan","2026-12-12","2027-01-15","open","Tuition, stipend, housing, medical","CS, AI, EE"],
-["Middle East","Study in Saudi","Saudi Arabia","https://studyinsaudi.moe.gov.sa","Opens ~Jan","2027-01-05","2027-04-30","jan","Tuition, stipend, housing, flights","Any"],
-["Middle East","MBZUAI MSc","UAE","https://mbzuai.ac.ae","Deadline ~15 Dec, later round possible","2026-12-12","2026-12-15","open","Full tuition, stipend, housing","ML, CV, NLP, robotics"],
-["Middle East","Khalifa University graduate scholarship","UAE","https://www.ku.ac.ae","Usually Jan–Mar","2027-01-01","2027-03-15","jan","Tuition, stipend","CS, engineering"],
-["Middle East","Hamad Bin Khalifa University (HBKU)","Qatar","https://www.hbku.edu.qa","Usually Jan–Feb","2026-12-12","2027-02-01","open","Tuition, stipend","CS, data science"],
-["Middle East","Türkiye Burslari","Turkey","https://www.turkiyeburslari.gov.tr","~10 Jan to 20 Feb","2027-01-10","2027-02-20","jan","Tuition, stipend, housing, flights, language year","Any"],
-["Middle East","KFUPM graduate assistantship","Saudi Arabia","https://www.kfupm.edu.sa","Usually Feb–Mar","2027-02-01","2027-03-31","spring","Tuition, stipend, housing, medical","CS, engineering"],
-["Middle East","Qatar University graduate assistantship","Qatar","https://www.qu.edu.qa","Usually Feb–Mar","2027-02-01","2027-03-15","spring","Tuition, monthly stipend","CS, engineering"],
-["Australia & NZ","Australia Awards Africa","Australia","https://australiaawardsafrica.org","Usually opens Feb","2027-02-01","2027-04-30","spring","Full","Development priority fields"],
-["Australia & NZ","Research Training Program (RTP)","Australia","https://www.unimelb.edu.au","University rounds, often Oct–Mar",null,null,"open","Tuition, stipend","Research master's"],
-["Australia & NZ","Manaaki New Zealand Scholarships","New Zealand","https://www.nzscholarships.govt.nz","Usually Feb–Mar; check eligible countries","2027-02-15","2027-03-31","spring","Full","Any"],
-["Europe","Erasmus Mundus Joint Masters","EU, several countries","https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en","Programme deadlines Dec–Jan","2026-12-12","2027-01-15","open","Tuition, €1,400/month, travel","Many CS, AI, cyber, data"],
-["Europe","ETH Zurich ESOP","Switzerland","https://ethz.ch","~15 Dec","2026-12-12","2026-12-15","open","Tuition plus CHF 12k per semester","CS, data science"],
-["Europe","EPFL Excellence Fellowship","Switzerland","https://www.epfl.ch","~15 Dec","2026-12-12","2026-12-15","open","Tuition plus CHF 10k per semester","CS, data science"],
-["Europe","Stipendium Hungaricum","Hungary","https://stipendiumhungaricum.hu","Deadline ~mid Jan","2026-12-12","2027-01-15","open","Tuition, stipend, housing, insurance","Any"],
-["Europe","Swedish Institute Scholarships (SISGP)","Sweden","https://si.se/en","University application ~15 Jan, SI application Feb","2026-12-12","2027-01-15","open","Tuition, SEK 12k/month, travel","Any"],
-["Europe","Eiffel Excellence Scholarship","France","https://www.campusfrance.org","University deadline ~early Jan","2026-12-12","2027-01-08","open","€1,181/month, travel, insurance","Engineering, CS"],
-["Europe","DAAD scholarships","Germany","https://www.daad.de/en/","Varies by programme",null,null,"open","Tuition, €934/month, insurance, travel","Development-related"],
-["Europe","VLIR-UOS","Belgium","https://www.vliruos.be","Usually Feb","2027-01-20","2027-02-28","spring","Full","Development-related"],
-["Europe","Holland High Potential and university scholarships","Netherlands","https://www.studyinnl.org","~1 Feb","2026-12-12","2027-02-01","open","Partial to full","CS, AI"],
-["Europe","MAECI Italian Government Scholarship","Italy","https://studyinitaly.esteri.it","Usually Feb–Mar","2027-02-01","2027-03-31","spring","Monthly allowance, tuition waiver","Any"],
-["Europe","Romanian Government Scholarship","Romania","https://www.studyinromania.gov.ro","Usually Feb–Mar","2027-02-01","2027-03-15","spring","Tuition, stipend, housing","Any"],
-["Europe","NAWA scholarships","Poland","https://nawa.gov.pl","Varies; check whether Kenya is listed",null,null,"later","Tuition, stipend","Engineering, ICT"],
-["Europe","Commonwealth Master's Scholarships","UK","https://cscuk.fcdo.gov.uk","Usually Oct–Dec; may have closed",null,null,"later","Full","Development priority"],
-["Europe","Chevening","UK","https://www.chevening.org","Closed; reopens ~Aug 2027",null,null,"later","Full","Any"],
-["Europe","Finland and Norway university waivers","Finland / Norway","https://www.studyinfinland.fi","Application ~Jan","2027-01-02","2027-01-20","jan","Tuition waiver; Norway public universities are tuition-free","CS"],
-["Europe","Danish Government Scholarship (via universities)","Denmark","https://studyindenmark.dk","University deadline ~1 Mar","2027-01-15","2027-03-01","spring","Tuition waiver, living grant at some universities","CS, data science"],
-["Europe","Government of Ireland International Education Scholarship","Ireland","https://hea.ie","Usually Feb–Mar","2027-02-01","2027-03-15","spring","€10,000 stipend, full tuition waiver","Any"],
-["Europe","University of Tartu tuition waivers and scholarships","Estonia","https://ut.ee","Application ~Mar","2027-02-01","2027-03-15","spring","Tuition waiver, some with stipend","CS, software engineering"],
-["Europe","Leiden Excellence Scholarship (LExS)","Netherlands","https://www.universiteitleiden.nl","~1 Feb","2026-12-12","2027-02-01","open","Tuition waiver, up to full","CS, AI"],
-["Europe","Heinrich Böll Foundation scholarship","Germany","https://www.boell.de","Deadline ~1 Mar; usually needs admission to a German university first","2027-01-15","2027-03-01","spring","€934/month, extras","Any"],
-["Europe","World in Serbia","Serbia","https://www.mfa.gov.rs","Usually Mar–Apr","2027-03-01","2027-04-15","spring","Tuition, housing, stipend","Any"],
-["Southeast Asia","Albukhary International University (AIU) Scholarship","Malaysia","https://aiu.edu.my","Intakes usually open early in the year; check the admissions page","2027-01-05","2027-04-30","jan","Tuition, housing, meals, allowance (for students with financial need)","Postgraduate programmes incl. computing/business","University"],
-["Southeast Asia","Multimedia University (MMU) graduate research assistantship","Malaysia","https://www.mmu.edu.my","Year-round, through a supervisor's research grant",null,null,"open","Tuition waiver, monthly stipend","CS, IT, AI, cybersecurity","University"],
-["Southeast Asia","Universiti Teknologi PETRONAS Graduate Assistantship (GA)","Malaysia","https://www.utp.edu.my","Several intakes a year",null,null,"open","Tuition waiver, monthly allowance","Computing, engineering","University"],
-["Southeast Asia","Universiti Malaya Graduate Research Assistantship","Malaysia","https://www.um.edu.my","Year-round, apply with a supervisor",null,null,"open","Tuition, monthly stipend","CS, data science","University"],
-["Southeast Asia","UBD Graduate Scholarship","Brunei","https://ubd.edu.bn","Usually Jan–Mar","2027-01-10","2027-03-15","jan","Tuition, stipend, housing, flights","Master's by research incl. computing","University"],
-["Southeast Asia","Chulalongkorn Graduate Scholarship for ASEAN and non-ASEAN","Thailand","https://www.grad.chula.ac.th","Usually Feb–Apr","2027-02-01","2027-04-15","spring","Tuition, monthly stipend","Any","University"],
-["East Asia","University of Science & Technology (UST) scholarship","South Korea","https://ust.ac.kr","Spring round ~Mar–Apr",null,null,"later","Tuition, stipend at research institutes","CS, AI, engineering","University"],
-["East Asia","Seoul National University Global Scholarship","South Korea","https://en.snu.ac.kr","Admission rounds ~Mar–Apr",null,null,"later","Tuition, living stipend","Any","University"],
-["East Asia","Shanghai Government Scholarship","China","https://www.campuschina.org","Usually Jan–Apr via Shanghai universities","2027-01-10","2027-04-15","jan","Tuition, housing, stipend","Any","Government"],
-["East Asia","Honjo International Scholarship","Japan","https://www.hisf.or.jp","Usually Sep–Oct",null,null,"later","Monthly stipend","Any (enrolled/admitted in Japan)","Foundation"],
-["Middle East","King Saud University scholarship","Saudi Arabia","https://ksu.edu.sa","Through Study in Saudi, ~Jan–Apr","2027-01-05","2027-04-30","jan","Tuition, stipend, housing, flights","CS, engineering","University"],
-["Middle East","Koç University fully funded MS","Turkey","https://gsse.ku.edu.tr","Usually Feb–Mar for fall","2027-02-01","2027-03-31","spring","Tuition, monthly stipend, housing","CS, EE, data science","University"],
-["Middle East","Sabancı University graduate scholarship","Turkey","https://www.sabanciuniv.edu","Usually Feb–Apr","2027-02-01","2027-04-15","spring","Tuition, stipend","CS, data science","University"],
-["Middle East","Bilkent University fully funded MS","Turkey","https://www.bilkent.edu.tr","Usually Feb–Apr","2027-02-01","2027-04-15","spring","Tuition, stipend, housing","CS, EE","University"],
-["Europe","KAAD scholarship (for African students)","Germany","https://www.kaad.de","Through partner offices in Kenya; check current call",null,null,"later","Monthly stipend, insurance, travel","Any","Foundation"],
-["Europe","Konrad-Adenauer-Stiftung international scholarship","Germany","https://www.kas.de","Usually ~Jan 15 and Jul 15","2026-12-12","2027-01-15","open","€934/month, extras","Any","Foundation"],
-["Europe","Friedrich Ebert Stiftung scholarship","Germany","https://www.fes.de","Rolling with set selection dates",null,null,"open","€934/month, extras","Any","Foundation"],
-["Europe","Amsterdam Excellence Scholarship","Netherlands","https://www.uva.nl","~Jan 15","2026-12-12","2027-01-15","open","€25,000 for the year","CS, AI, data science","University"],
-["Europe","Utrecht Excellence Scholarship","Netherlands","https://www.uu.nl","~Feb 1","2026-12-12","2027-02-01","open","Tuition, living costs","CS, AI","University"],
-["Europe","TU Delft Justus & Louise van Effen Excellence","Netherlands","https://www.tudelft.nl","~Dec 1–Jan 15",null,null,"open","Tuition, €1,100/month","CS, engineering","University"],
-["Europe","Lund University Global Scholarship","Sweden","https://www.lunduniversity.lu.se","~Feb 1","2026-12-12","2027-02-01","open","Tuition, partial or full","CS, AI","University"],
-["Europe","Uppsala University IPK scholarship","Sweden","https://www.uu.se","~Feb 1","2026-12-12","2027-02-01","open","Tuition waiver","CS, data science","University"],
-["Europe","University of Bologna study grants","Italy","https://www.unibo.it","Usually Feb–Mar","2027-01-20","2027-03-15","spring","€11,000 per year, tuition waiver","CS, AI","University"],
-["Europe","University of Padua international excellence","Italy","https://www.unipd.it","Usually Jan–Mar","2027-01-10","2027-03-15","jan","€8,000 per year, tuition waiver","CS, data science","University"],
-["Europe","Paris-Saclay International Master's Scholarship","France","https://www.universite-paris-saclay.fr","Usually Jan–Mar","2026-12-12","2027-03-01","open","€10,000 per year, travel","CS, AI, data science","University"],
-["Europe","Aalto University scholarship","Finland","https://www.aalto.fi","Application ~Jan","2026-12-12","2027-01-15","open","Tuition, plus living grant for top tier","CS, ML, data science","University"],
-["Russia & Central Asia","Open Doors Olympiad (Russia)","Russia","https://od.globaluni.ru","Usually Oct–Jan","2026-12-12","2027-01-15","open","Free tuition through the government quota","CS, IT","Government"],
-["Russia & Central Asia","Russian Government Quota","Russia","https://education-in-russia.com","Usually open; closes ~Jan–Feb","2026-12-12","2027-02-15","open","Tuition, dormitory, small stipend","Any"],
-["Russia & Central Asia","Nazarbayev University graduate scholarship","Kazakhstan","https://nu.edu.kz","Usually Jan–Mar","2027-01-05","2027-03-15","jan","Tuition, stipend","CS, engineering"]
-].map(r=>({reg:r[0],name:r[1],cty:r[2],url:r[3],win:r[4],s:r[5],e:r[6],st:r[7],cov:r[8],fld:r[9],
- typ:r[10]||(/Foundation|Böll/.test(r[1])?"Foundation":/Universit|KAUST|MBZUAI|HBKU|ETH|EPFL|AIT|KAIST|Leiden|Tartu|Nazarbayev|Khalifa|assistantship|Research Training|waiver|Holland/i.test(r[1])?"University":"Government")}));
+// region, name, country, url, when, start, end (ISO), status, covers, fields, funder (G/U/F), English, note, checked on official page (1/0)
+// ---------- Middle East ----------
+["Middle East","KAUST MS Fellowship","Saudi Arabia","https://admissions.kaust.edu.sa","Round 2: 28 Sep 2026 to 3 Jan 2027; decisions by 17 Mar","2026-09-28","2027-01-03","open","Tuition, USD 20,000 a year, shared housing, health insurance, travel in and out","CS, AI, EE, applied maths","U","IELTS 7.0 or equivalent; waiver only for degrees from a few English-speaking countries","No fee, GRE optional, three referees, GPA 3.0 minimum",1],
+["Middle East","Qatar University Graduate Scholarship (Full Package)","Qatar","https://www.qu.edu.qa/en-us/students/admission/Pages/scholarships.aspx","1 Dec 2026 to 28 Feb 2027","2026-12-01","2027-02-28","open","Tuition, QAR 6,000 a month, QAR 4,000 housing allowance, airfare, healthcare","Computing and others","U","Not confirmed; unconditional admission normally needs a test score","Needs unconditional admission and an interview. Figures from the Qatar News Agency release of 8 Dec 2026",0],
+["Middle East","Türkiye Bursları","Turkey","https://www.turkiyeburslari.gov.tr","10 Jan to 20 Feb (official calendar; 2027 notice still to come)","2027-01-10","2027-02-20","soon","Tuition, monthly stipend, accommodation, health insurance, flight, Turkish language year","Any","G","Depends on the programme","Free to apply. Master's applicants must be under 30 with at least 75%",1],
+["Middle East","Hamad Bin Khalifa University (HBKU) MS","Qatar","https://www.hbku.edu.qa/cse/admission-requirements","Closes 1 Feb 2027","2026-12-12","2027-02-01","open","A limited number of tuition waivers; stipend and housing not confirmed","Data science and engineering, CS","U","IELTS 6.5 or TOEFL 79","Application fee QAR 250. Do not assume full funding",1],
+["Middle East","Khalifa University master's scholarship","UAE","https://www.ku.ac.ae","Fall 2027 deadline not published",null,null,"later","Tier I/II: tuition, housing, medical insurance, flights, visa","CS, engineering","U","","No separate scholarship form; awarded with admission",1],
+["Middle East","MBZUAI MSc","UAE","https://mbzuai.ac.ae","Closed 15 Dec 2026; reopens about Sep 2027","2026-09-01","2026-12-15","closed","Tuition, stipend, insurance, visa; housing from the stipend","ML, CV, NLP, robotics","U","","",0],
+["Middle East","KFUPM thesis MS with scholarship","Saudi Arabia","https://cgis.kfupm.edu.sa","Closed 15 Dec 2026","2026-09-01","2026-12-15","closed","Tuition, furnished housing, airfare, medical, stipend","CS, engineering","U","IELTS 6.0, TOEFL 70 or Duolingo 105","The Jan–Feb window is for the self-funded project MS",1],
+["Middle East","Study in Saudi","Saudi Arabia","https://studyinsaudi.moe.gov.sa","Usually opens about January","2027-01-05","2027-04-30","soon","Tuition, stipend, housing, flights","Any","G","","",0],
+["Middle East","King Saud University scholarship","Saudi Arabia","https://ksu.edu.sa","Through Study in Saudi, about Jan–Apr","2027-01-05","2027-04-30","soon","Tuition, stipend, housing, flights","CS, engineering","U","","",0],
+["Middle East","Sabancı University funded MSc","Turkey","https://www.sabanciuniv.edu","Fall 2027 applications expected Apr–Jun 2027",null,null,"later","Tuition waiver, stipend, housing support (with thesis MSc admission)","CS, data science","U","TOEFL or IELTS, and usually GRE","",0],
+["Middle East","Bilkent University funded MS","Turkey","https://www.bilkent.edu.tr","Fall 2027 applications expected Apr–Jun 2027",null,null,"later","Tuition, stipend, housing","CS, EE","U","TOEFL or IELTS, and usually GRE","",0],
+["Middle East","Koç University funded MS","Turkey","https://gsse.ku.edu.tr","Usually Feb–Mar for fall","2027-02-01","2027-03-31","soon","Tuition, monthly stipend, housing","CS, EE, data science","U","","",0],
+// ---------- East Asia ----------
+["East Asia","Global Korea Scholarship (GKS-Graduate)","South Korea","https://www.studyinkorea.go.kr","2027 guidelines not out; embassy track ran 12–25 Feb in 2026","2027-02-10","2027-02-25","soon","Airfare, tuition, about KRW 1.38 million a month, Korean language year. Housing is paid from the stipend","Any","G","No test required; IELTS or TOEFL earns extra points","Kenya had 7 embassy-track places in 2026. Under 40, grades 80% or above, apostilled documents",1],
+["East Asia","TaiwanICDF International Higher Education Scholarship","Taiwan","https://www.icdf.org.tw/wSite/ct?xItem=12505&ctNode=31562&mp=2","1 Dec 2026 to 15 Mar 2027 (some universities earlier, e.g. NTHU 25 Feb)","2026-12-01","2027-03-15","open","Tuition, monthly stipend, accommodation, insurance, airfare","AI and innovative applications (NDHU), information systems (NTHU)","G","Set by each university","Kenya is on the 2027 list. Two applications: TaiwanICDF and the university",1],
+["East Asia","KAIST international graduate admission","South Korea","https://admission.kaist.ac.kr/intl-graduate","Fall 2027: 7 Jan to 5 Feb 2027","2027-01-07","2027-02-05","soon","Tuition, health insurance, stipend tied to research work. Dormitory not covered","CS, AI","U","","",0],
+["East Asia","GIST international admission","South Korea","https://www.gist.ac.kr/iadm/html/sub02/020101.html","Fall 2027: 9 Mar to 8 Apr 2027","2027-03-09","2027-04-08","soon","Amounts not confirmed","AI, EECS","U","","",1],
+["East Asia","Chinese Government Scholarship, university track (SJTU)","China","https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268","Closes 15 Feb 2027; Shanghai Government and SJTU awards 31 Mar","2026-12-15","2027-02-15","open","Tuition, dormitory, stipend, insurance","CS, AI","U","","Fee RMB 800. Computer science needs a supervisor's letter of intent first",1],
+["East Asia","Chinese Government Scholarship, university track (Tsinghua)","China","https://yz.tsinghua.edu.cn/en","Second round about 1 Jan to 27 Feb 2027","2027-01-01","2027-02-27","soon","Tuition, dormitory, stipend, insurance","CS, AI","U","","Fee RMB 800. First-round applicants have better odds for the full award",0],
+["East Asia","Chinese Government Scholarship, university track (Zhejiang)","China","https://iczu.zju.edu.cn","Reported deadline 31 Dec 2026","2026-12-12","2026-12-31","open","Tuition, dormitory, stipend, insurance","CS, AI","U","","Date not confirmed on the official page",0],
+["East Asia","Chinese Government Scholarship via Kenya's Ministry of Education","China","https://www.campuschina.org","Closed 18 Nov 2026","2026-10-01","2026-11-18","closed","Tuition, housing, stipend, insurance","Any","G","","",0],
+["East Asia","Shanghai Government Scholarship","China","https://www.campuschina.org","Through Shanghai universities; SJTU closes 31 Mar 2027","2027-01-10","2027-03-31","soon","Tuition, housing, stipend","Any","G","","",0],
+["East Asia","MEXT, embassy track","Japan","https://www.ke.emb-japan.go.jp","Last call closed 19 May 2026; next expected April 2027",null,null,"later","Tuition, monthly allowance, flights","Any","G","","",0],
+["East Asia","MEXT, university recommendation track","Japan","https://www.studyinjapan.go.jp","Each university sets its own dates, often Nov–Feb",null,null,"later","Tuition, about ¥144k a month, flights","Any","G","","",0],
+["East Asia","JICA ABE Initiative","Japan","https://www.jica.go.jp","Announced through JICA Kenya",null,null,"later","Full, plus internship","Engineering, ICT","G","","Usually needs employer nomination; age limit 35",0],
+["East Asia","HKUST MPhil with Postgraduate Studentship","Hong Kong","https://cse.hkust.edu.hk/pg/admissions/recruiting/","Early round closed 15 Aug 2026; regular deadline not confirmed",null,null,"later","About HKD 229,620 a year. Tuition and housing come out of it","CS (research)","U","Can apply without a test; must meet the rule before enrolling","",1],
+["East Asia","Taiwan university scholarships (NTU, NTHU, NYCU)","Taiwan","https://www.ntu.edu.tw","Usually Feb–Mar","2027-02-01","2027-03-15","soon","Tuition, stipend","CS, EE","U","","",0],
+["East Asia","University of Science & Technology (UST) scholarship","South Korea","https://ust.ac.kr","Spring round about Mar–Apr",null,null,"later","Tuition, stipend at research institutes","CS, AI, engineering","U","","",0],
+["East Asia","Seoul National University Global Scholarship","South Korea","https://en.snu.ac.kr","Admission rounds about Mar–Apr",null,null,"later","Tuition, living stipend","Any","U","","",0],
+["East Asia","Honjo International Scholarship","Japan","https://www.hisf.or.jp","Usually Sep–Oct",null,null,"later","Monthly stipend","Any (enrolled or admitted in Japan)","F","","",0],
+// ---------- Southeast Asia ----------
+["Southeast Asia","Brunei Darussalam Government Scholarship","Brunei","https://www.mfa.gov.bn/scholarships/government","15 Dec 2026 to 15 Feb 2027","2026-12-15","2027-02-15","open","Tuition, allowance, housing, flights (2027 amounts not confirmed)","UBD / UTB computing","G","","Age limit 35. Check that Kenya is on this year's list. Separate UBD or UTB admission needed",0],
+["Southeast Asia","Malaysia International Scholarship (MIS)","Malaysia","https://biasiswa.mohe.gov.my/INTER/index.php","2027 call not announced; last cycle 4 Mar to 3 Apr 2026","2027-03-01","2027-04-03","soon","Tuition and RM 1,500 a month. No housing, flights or insurance","Any","G","Medium-of-instruction letter accepted","Commonwealth countries eligible. CGPA 3.0. Research proposal for research master's",1],
+["Southeast Asia","NUS Research Scholarship","Singapore","https://nusgs.nus.edu.sg/scholarships/nus-research-scholarship","Set by each faculty",null,null,"later","Tuition and SGD 2,900 a month. No housing or airfare","Master's by research","U","","Research places in computing are scarce and usually need a supervisor",0],
+["Southeast Asia","KNB Scholarship","Indonesia","https://knb.kemdiktisaintek.go.id","2027 dates not out; last cycle 2 Feb to 31 Mar 2026","2027-02-01","2027-03-31","soon","Tuition, living, flights, language year","Any","G","","Age limit 35. Most programmes are taught in Indonesian",0],
+["Southeast Asia","Universiti Malaya Graduate Research Assistantship","Malaysia","https://www.um.edu.my","Year-round, apply with a supervisor",null,null,"later","Tuition, monthly stipend from the supervisor's grant","CS, data science","U","","Depends on the supervisor's grant; not guaranteed",0],
+["Southeast Asia","Universiti Teknologi PETRONAS Graduate Assistantship","Malaysia","https://www.utp.edu.my","Several intakes a year",null,null,"later","Tuition waiver, allowance. Accommodation not covered","Computing, engineering","U","","",1],
+["Southeast Asia","Multimedia University graduate research assistantship","Malaysia","https://www.mmu.edu.my","Year-round, through a supervisor's research grant",null,null,"later","Tuition waiver, monthly stipend","CS, IT, AI, cybersecurity","U","","",0],
+["Southeast Asia","Albukhary International University (AIU) Scholarship","Malaysia","https://aiu.edu.my","Intakes usually open early in the year","2027-01-05","2027-04-30","soon","Tuition, housing, meals, allowance (for students with financial need)","Postgraduate computing and business","U","","",0],
+["Southeast Asia","UBD Graduate Scholarship","Brunei","https://ubd.edu.bn","Usually Jan–Mar","2027-01-10","2027-03-15","soon","Tuition, stipend, housing, flights","Master's by research incl. computing","U","","",0],
+["Southeast Asia","AIT scholarships","Thailand","https://ait.ac.th/financial/ait-scholarships/","Aug 2027 intake: 15 Jul 2027; King's scholarship about 31 Mar",null,null,"later","Tuition only, full or part. Living costs not covered","CS, AI, data science","U","Full awards need English 6.0","",0],
+["Southeast Asia","Chulalongkorn graduate scholarship","Thailand","https://academic.chula.ac.th","About May 2027",null,null,"later","Tuition, monthly stipend","Any","U","","",0],
+["Southeast Asia","TICA Thailand International Postgraduate Programme","Thailand","https://tica-thaigov.mfa.go.th","Early in the year",null,null,"later","Tuition, living, flights","Development-related","G","","",0],
+// ---------- Africa ----------
+["Africa","AIMS South Africa, Master's in AI for Science","South Africa","https://ai.aims.ac.za/apply","Opens 4 Jan 2027; closes 8 Mar 2027","2027-01-04","2027-03-08","soon","Full Google DeepMind scholarship for all 40 students, plus equipment and compute","AI, machine learning","U","No test stated","African citizens resident in Africa with a four-year degree. CV, 500-word motivation letter, samples of work, coding task",1],
+["Africa","Carnegie Mellon University Africa (with Mastercard Foundation Scholars)","Rwanda","https://www.africa.engineering.cmu.edu/admissions/how-to-apply/index.html","Final deadline 15 Jan 2027","2026-09-01","2027-01-15","open","Mastercard Scholars: tuition, fees, health insurance, travel, basic living costs. Need-based, not guaranteed","MS Engineering AI, MSIT, MS ECE","U","Duolingo, IELTS or TOEFL required; waiver only for US, UK or Canadian degrees","No fee, no GRE. Three recommenders, essays, a video essay and an online test",1],
+["Africa","American University in Cairo, Mastercard Foundation Scholars","Egypt","https://www.aucegypt.edu/admissions/fellowships/mastercard-foundation-scholars-program","Apply before 1 Apr 2027","2026-12-12","2027-04-01","open","Tuition, stipend, dorm, medical insurance, round-trip airfare, laptop","Check whether your programme is eligible","U","Not confirmed","African citizens living in Africa, 35 or under, GPA 3.2, financial need",1],
+["Africa","Mandela Rhodes Scholarship (2028 start)","South Africa","https://www.mandelarhodes.org/scholarship/apply/","9 Mar to 14 Apr 2027","2027-03-09","2027-04-14","soon","Tuition, accommodation and meals, medical aid, airfare","Any master's at a South African university","F","","Ages 19–29, any African citizen, strong leadership record. Three references, two essays",1],
+["Africa","AIMS structured master's (Rwanda, Senegal, Ghana, Cameroon)","Several","https://nexteinstein.org","2027 dates not published; last cycle closed 15 Mar 2026",null,null,"later","Tuition, accommodation, meals, travel","Mathematical sciences, data science","U","","",0],
+["Africa","Stellenbosch MSc Machine Learning & AI (DeepMind scholarships)","South Africa","https://mlai.sun.ac.za","January 2027 intake closed 15 Aug 2026; next call mid-2027",null,null,"later","Full scholarship for selected students","Machine learning, AI","U","","",0],
+["Africa","Mauritius–Africa Scholarship Scheme","Mauritius","https://education.govmu.org","About 17–31 Mar 2027, via Kenya's Ministry of Education","2027-02-15","2027-03-31","soon","Tuition, about MUR 16,500 a month","May cover research degrees only","G","","Dates and levels not confirmed on the official call",0],
+["Africa","Mastercard Foundation Scholars at UCT","South Africa","https://www.uct.ac.za","Closed 31 Oct 2026","2026-08-01","2026-10-31","closed","Full","Coursework master's","U","","",0],
+// ---------- Europe ----------
+["Europe","Erasmus Mundus DEAI (Data Engineering and AI)","Belgium, Spain and others","https://deai.ulb.be/home/students/admission/","20 Oct 2026 to 18 Jan 2027, 11:00 UTC; references by 25 Jan","2026-10-20","2027-01-18","open","Erasmus Mundus scholarship: tuition and a monthly allowance (amount not on the programme page)","Data engineering, AI","U","B2 test: IELTS 5.5 or TOEFL 72","Successor to BDMA. No minimum GPA. Two references",1],
+["Europe","Erasmus Mundus MAIA (Medical Imaging and Applications)","Spain, France, Italy","https://maiamaster.org/admission/","Scholarship deadline 19 Feb 2027","2026-11-24","2027-02-19","open","About 17 Erasmus Mundus scholarships: tuition and monthly allowance","Medical imaging, machine learning","U","Medium-of-instruction letter accepted","Motivation letter, CV, two referees. No certified copies at this stage",1],
+["Europe","Erasmus Mundus EDISS (Data-Intensive Intelligent Software Systems)","Finland, Spain, Italy, Sweden","https://www.master-ediss.eu/admission/","16 Nov 2026 to 12 Jan 2027, 15:00 Helsinki","2026-11-16","2027-01-12","open","Erasmus Mundus scholarship: tuition and monthly allowance","Data-intensive software, AI","U","IELTS Academic 6.5 or TOEFL iBT only; English-medium degrees outside the EU/EEA and a few countries are not exempt","Two academic references and a 2-minute video",1],
+["Europe","Erasmus Mundus AISS (AI for Sustainable Societies)","Estonia, Portugal, Finland","https://aissprogram.eu/","2 Dec 2026 to 2 Feb 2027","2026-12-02","2027-02-02","open","Scholarship details not on the landing page","AI","U","","",1],
+["Europe","Erasmus Mundus IMLEX (Imaging and Light in Extended Reality)","Finland and partners","https://imlex.org/how-to-apply/","2 Dec 2026 to 13 Jan 2027","2026-12-02","2027-01-13","open","Full scholarships with monthly allowance for the best applicants","Imaging, XR, CS","U","Probably a test","No application fee. Two recommendations and a 2-minute video",1],
+["Europe","Erasmus Mundus CYBERSURE","Norway, Finland, Sweden and others","https://cybersure-master.eu/","16 Nov 2026 to 4 Jan 2027","2026-11-16","2027-01-04","open","50+ scholarships covering tuition, travel and living","Cybersecurity","U","","",1],
+["Europe","Erasmus Mundus CYBERUS","France and partners","https://master-cyberus.eu/","1 Dec 2026 to 31 Mar 2027","2026-12-01","2027-03-31","open","Amounts not on the page","Cybersecurity","U","","",1],
+["Europe","Erasmus Mundus QuanTEEM","France and partners","https://www.quanteem.eu/","Reported deadline 4 Apr 2027","2026-12-12","2027-04-04","open","€1,400 a month for two years, tuition and insurance waived","Quantum technologies","U","","Aimed at physics and engineering backgrounds",0],
+["Europe","Erasmus Mundus EMAI (Artificial Intelligence)","Spain, Netherlands, Italy, Slovenia","https://www.upf.edu/web/emai/access-admission","Fee-waiver window to 2 Feb 2027","2026-11-25","2027-02-02","open","Reported as tuition waivers only for 2027–29; no full scholarships","AI","U","","Confirm funding on the official page before applying",0],
+["Europe","Erasmus Mundus catalogue (all programmes)","EU, several countries","https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en","Most programme deadlines fall Dec–Feb",null,null,"later","Tuition, €1,400 a month","Many CS, AI, cyber, data","G","","",0],
+["Europe","Stipendium Hungaricum","Hungary","https://stipendiumhungaricum.hu","Open; deadline about 15 Jan 2027","2026-12-14","2027-01-15","open","Tuition, dormitory or housing contribution, small stipend, medical insurance. No airfare","Any","G","Set by each university","Kenyans also need nomination by the Ministry of Education, which sets its own earlier deadline",0],
+["Europe","VLIR-UOS ICP: MSc Statistics and Data Science (Hasselt)","Belgium","https://www.uhasselt.be/en/study/programmes/master-of-statistics-and-data-science-icp","February 2027 (1 or 28 Feb; confirm)","2026-12-12","2027-02-01","open","Tuition, monthly allowance, travel, insurance","Statistics, data science","G","","10 scholarships a year. Age limit 35. Confirm Kenya on the country list",0],
+["Europe","Maastricht University NL-High Potential Scholarship","Netherlands","https://www.maastrichtuniversity.nl/scholarships/maastricht-university-nl-high-potential-scholarship","1 Oct 2026 to 1 Feb 2027","2026-10-01","2027-02-01","open","Tuition, living costs, insurance, visa","Data science, AI","U","","Very selective. The programme application may have had an earlier deadline",0],
+["Europe","Swedish Institute Scholarships (SISGP)","Sweden","https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/","University application by 15 Jan; scholarship form 9–25 Feb 2027","2026-10-16","2027-01-15","open","Tuition, SEK 12,000 a month, travel grant","Any","G","","Requires demonstrated work experience (historically 3,000 hours) plus leadership",0],
+["Europe","University of Twente Scholarship","Netherlands","https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship","15 Oct 2026 to 1 Apr 2027","2026-10-15","2027-04-01","open","€3,000 to €22,000 a year. Partial","CS, data science","U","Programme's English test","Needs admission first; allow 8 weeks",1],
+["Europe","University of Padua International Excellence Scholarship","Italy","https://www.unipd.it/en/padua-international-excellence-scholarship-programme","Second admission call open to 1 Mar 2027","2026-12-12","2027-03-01","open","€8,000 a year and fee waiver. Partial","CS, data science","U","","Most awards go in the first round",1],
+["Europe","Paris-Saclay IDEX International Master's Scholarship","France","https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program-idex","By invitation after applying; last cycle late March","2027-01-15","2027-03-31","soon","€10,000 a year. No accommodation","CS, AI, data science","U","","",0],
+["Europe","Finnish university scholarships (Aalto, Helsinki, Tampere, UEF)","Finland","https://www.studyinfinland.fi","Joint application about 5–21 Jan 2027","2027-01-05","2027-01-21","soon","Mostly tuition waivers, some with a first-year grant","CS, ML, data science","U","Test required","Not full funding",0],
+["Europe","KTH, Lund and Uppsala scholarships","Sweden","https://www.kth.se/en/studies/master/scholarships","With the university application, by 15 Jan 2027","2026-12-01","2027-01-15","open","Tuition only","CS, AI, data science","U","","No living costs",0],
+["Europe","MAECI Italian Government Scholarship","Italy","https://studyinitaly.esteri.it","2027/28 call not published; usually spring","2027-02-01","2027-03-31","soon","About €900 a month for 9 months; tuition waiver at the university's discretion","Any","G","","",0],
+["Europe","University of Bologna study grants","Italy","https://www.unibo.it","Usually Feb–Mar","2027-01-20","2027-03-15","soon","€11,000 a year, tuition waiver","CS, AI","U","","",0],
+["Europe","Romanian Government Scholarship","Romania","https://www.studyinromania.gov.ro","Expected about March 2027","2027-02-01","2027-03-31","soon","Tuition, dormitory, small stipend","Any","G","","Usually includes a Romanian language year",0],
+["Europe","Amsterdam Excellence Scholarship","Netherlands","https://www.uva.nl","About 15 Jan","2026-12-12","2027-01-15","open","€25,000 for the year","CS, AI, data science","U","","",0],
+["Europe","Utrecht Excellence Scholarship","Netherlands","https://www.uu.nl","About 1 Feb","2026-12-12","2027-02-01","open","Tuition, living costs","CS, AI","U","","",0],
+["Europe","Danish Government Scholarship (via universities)","Denmark","https://studyindenmark.dk","University deadline about 1 Mar","2027-01-15","2027-03-01","soon","Tuition waiver, living grant at some universities","CS, data science","U","","",0],
+["Europe","University of Tartu tuition waivers and scholarships","Estonia","https://ut.ee","Application about March","2027-02-01","2027-03-15","soon","Tuition waiver, some with stipend","CS, software engineering","U","","",0],
+["Europe","Heinrich Böll Foundation scholarship","Germany","https://www.boell.de","About 1 Mar; usually needs admission to a German university first","2027-01-15","2027-03-01","soon","€934 a month, extras","Any","F","","",0],
+["Europe","Konrad-Adenauer-Stiftung international scholarship","Germany","https://www.kas.de","Usually about 15 Jan and 15 Jul","2026-12-12","2027-01-15","open","€934 a month, extras","Any","F","","",0],
+["Europe","Friedrich Ebert Stiftung scholarship","Germany","https://www.fes.de","Rolling with set selection dates",null,null,"later","€934 a month, extras","Any","F","","",0],
+["Europe","KAAD scholarship (for African students)","Germany","https://www.kaad.de","Through partner offices in Kenya",null,null,"later","Monthly stipend, insurance, travel","Any","F","","",0],
+["Europe","NAWA scholarships","Poland","https://nawa.gov.pl","Varies; check whether Kenya is listed",null,null,"later","Tuition, stipend","Engineering, ICT","G","","",0],
+["Europe","World in Serbia","Serbia","https://www.mfa.gov.rs","Usually Mar–Apr","2027-03-01","2027-04-15","soon","Tuition, housing, stipend","Any","G","","",0],
+["Europe","ETH Zurich ESOP","Switzerland","https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html","Closed 30 Nov 2026","2026-11-01","2026-11-30","closed","Tuition waiver and CHF 13,500 a semester","CS, data science","U","","",1],
+["Europe","EPFL Excellence Fellowship","Switzerland","https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/","Closed 15 Dec","2026-11-01","2026-12-15","closed","CHF 10,000 a semester and a student room","CS, data science","U","","",1],
+["Europe","TU Delft Justus & Louise van Effen Excellence","Netherlands","https://www.tudelft.nl","Closed 1 Dec 2026","2026-10-01","2026-12-01","closed","Tuition and living allowance","CS, engineering","U","","",0],
+["Europe","Leiden Excellence Scholarship (LExS)","Netherlands","https://www.universiteitleiden.nl","Reported closed 1 Dec 2026","2026-10-01","2026-12-01","closed","Tuition only","CS, AI","U","","",0],
+["Europe","Politecnico di Milano merit scholarships","Italy","https://www.polimi.it","Closed 15 Dec 2026","2026-10-01","2026-12-15","closed","€8,000–10,000 and fee waiver","CS, engineering","U","","",0],
+["Europe","Eiffel Excellence Scholarship","France","https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence","Universities' internal deadlines passed in Oct–Nov 2026","2026-10-01","2026-11-30","closed","€1,200 a month, travel, insurance. Tuition not covered","Engineering, CS","G","","Only French institutions can nominate. Age limit 29",1],
+["Europe","Czech Government Scholarship","Czech Republic","https://www.msmt.cz","Closed 30 Sep 2026","2026-07-01","2026-09-30","closed","Tuition, stipend","Any","G","","",0],
+["Europe","DAAD EPOS (development-related postgraduate courses)","Germany","https://www.daad.de/en/","Most course deadlines Aug–Oct",null,null,"no","Tuition, monthly stipend, insurance, travel","Development-related","G","","Requires at least two years of professional experience",0],
+["Europe","ARES scholarships","Belgium","https://www.ares-ac.be/en/scholarships-in-belgium-call-2027-2028-0","Closed 18 Sep 2026; next call Aug 2027",null,null,"no","Full","Development-related","G","","Requires two years of work experience",1],
+["Europe","Invest Your Talent in Italy","Italy","https://investyourtalent.esteri.it/SitoIYT/EN/current-call","Kenya is not on the eligible list",null,null,"no","Stipend, tuition waiver, internship","Engineering, ICT","G","","",1],
+// ---------- UK & Ireland ----------
+["UK & Ireland","Oxford: Mastercard Foundation Scholars (via AfOx)","UK","https://www.afox.ox.ac.uk/education/mastercard-foundation-scholars-program-at-the-university-of-oxford","Apply to the course by its funding deadline: Advanced Computer Science 6 Jan, Social Data Science 7 Jan, Statistical Science 27 Jan 2027","2026-09-01","2027-01-07","open","Course fees and a living grant of about £21,805 a year. Housing is paid from the grant","One-year taught master's","U","IELTS 7.5 or TOEFL 110 as an offer condition; waiver at the department's discretion","African citizens resident in Africa. Course application fee £75. Advanced Computer Science expects a first-class degree",1],
+["UK & Ireland","Oxford: Weidenfeld-Hoffmann Scholarships and Leadership Programme","UK","https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme","With the course application, by 6 or 7 Jan 2027","2026-09-01","2027-01-07","open","All course fees and a living grant of at least £21,805","Advanced Computer Science, Social Data Science and others","U","As for the Oxford course","Kenya is listed. Upload the Weidenfeld-Hoffmann statement with the application",1],
+["UK & Ireland","Oxford: Clarendon Fund","UK","https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon","Automatic if you apply by the course's January deadline","2026-09-01","2027-01-07","open","Course fees and a living grant","Any","U","As for the Oxford course","About 200 awards a year on academic merit; no separate form",1],
+["UK & Ireland","Spärck AI Scholarships (UK government)","UK","https://www.gov.uk/guidance/sparck-masters-scholarship","Application link due early 2027; apply to the course first (Oxford courses close in January)","2027-01-15","2027-04-17","soon","Full tuition and a living stipend (about £21,805), plus a work placement","AI master's at Bristol, Cambridge, Edinburgh, Imperial, Manchester, Newcastle, Oxford, Southampton, UCL","G","Set by each university","Open to international students. No work-experience rule stated. One application only",1],
+["UK & Ireland","Loughborough–Ferguson Trust African Scholarship","UK","https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/loughborough-ferguson-trust-african-scholarship/","Closes 3 May 2027; results by 1 July","2026-12-12","2027-05-03","open","All tuition for one year, plus living expenses","Taught master's","U","","Must live in Africa and hold a Loughborough offer; normally a first-class degree",1],
+["UK & Ireland","Government of Ireland International Education Scholarship","Ireland","https://hea.ie/policy/internationalisation/goi-ies/","2027 call not published; last year 29 Jan to 12 Mar","2027-01-29","2027-03-12","soon","Full fee waiver and €10,000 for one year. Partial living costs","Any","G","Test required by Irish institutions","Needs an offer from an Irish institution",1],
+["UK & Ireland","Nottingham Developing Solutions Masters Scholarship","UK","https://www.nottingham.ac.uk/pgstudy/funding/developing-solutions-masters-scholarship","Closes 14 Apr 2027","2026-12-12","2027-04-14","open","50% or 100% of tuition. No stipend","Science and engineering master's","U","","All African nations eligible. Needs an offer first",1],
+["UK & Ireland","GREAT Scholarships (Kenya)","UK","https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/kenya","Deadlines vary by university",null,null,"later","At least £10,000 towards tuition","Varies by university","G","","Partial funding",1],
+["UK & Ireland","Bristol Think Big Postgraduate Scholarship","UK","https://www.bristol.ac.uk/international/fees-finances/scholarships/","Closes 19 Mar 2027","2026-12-12","2027-03-19","open","£6,500, £13,000 or £26,000 off tuition","Any","U","","Partial funding",0],
+["UK & Ireland","Commonwealth Master's Scholarships","UK","https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/","Closed 20 Oct 2026; next about Sep 2027","2026-09-01","2026-10-20","closed","Tuition, return airfare, £1,712 a month","Development themes","G","","No work-experience requirement. Applied for through a nominating agency",1],
+["UK & Ireland","Commonwealth Shared Scholarships","UK","https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/","Closed 10 Dec 2026; next about Dec 2027","2026-10-01","2026-12-10","closed","Tuition, airfare, monthly stipend","Listed courses incl. data science and AI","G","","Kenya eligible",1],
+["UK & Ireland","Gates Cambridge and Cambridge Trust","UK","https://www.gatescambridge.org","Funding deadline for computer science courses was 8 Dec 2026","2026-09-01","2026-12-08","closed","Fees, about £23,152 a year, airfare, visa","Any Cambridge postgraduate course","F","","",1],
+["UK & Ireland","Rhodes Scholarship (Kenya)","UK","https://www.rhodeshouse.ox.ac.uk","Closed 27 Aug 2026; next opens about Jun 2027","2026-06-01","2026-08-27","closed","Oxford fees, stipend, flights, visa","Any Oxford postgraduate course","F","","",1],
+["UK & Ireland","Edinburgh Mastercard Foundation Scholars","UK","https://www.ed.ac.uk/global/mastercard-foundation","Closed 19 Nov 2026","2026-09-15","2026-11-19","closed","Tuition, accommodation, travel, stipend","No computer science or AI course listed","U","","",1],
+["UK & Ireland","Chevening","UK","https://www.chevening.org","Closed; reopens about Aug 2027",null,null,"no","Tuition, stipend, flights","Any","G","","Requires 2,800 hours of work over at least two years after the first degree",1],
+["UK & Ireland","Ireland Fellows Programme (Africa)","Ireland","https://www.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/ireland-fellows-africa/","Closed July 2026",null,null,"no","Full","Any","G","","For Kenya it is by invitation only, and needs two to three years of work experience",1],
+// ---------- North America ----------
+["North America","Simon Fraser University MSc Computing Science (thesis)","Canada","https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html","Closes 19 Jan 2027 for Fall 2027","2026-10-01","2027-01-19","open","Guaranteed minimum CAD 24,000 a year for two years; tuition is paid from it. No airfare","Computing science","U","Probably a test","Transcripts, CV, three references, statement of purpose. Application fee applies",1],
+["North America","Perimeter Scholars International (PSI)","Canada","https://perimeterinstitute.ca/training/masters-program/psi-how-apply","Closes 24 Jan 2027","2026-10-01","2027-01-24","open","Tuition, accommodation, meals, stipend, health insurance, travel supplement","Theoretical physics only","U","Optional at application","Needs a physics or maths background. No fee, no GRE",1],
+["North America","University of Alberta MSc Computing Science (thesis)","Canada","https://www.ualberta.ca/computing-science/graduate-studies/","Closed 15 Dec 2026; late applications at the committee's discretion","2026-10-01","2026-12-15","closed","About CAD 30,800 a year","Computing science","U","Medium-of-instruction letter accepted","Fee CAD 135",1],
+["North America","UBC MSc Computer Science","Canada","https://www.cs.ubc.ca","Closed 21 Dec 2026","2026-09-15","2026-12-21","closed","Fully funded research master's","Computer science","U","","",1],
+["North America","Fulbright Foreign Student Program (Kenya)","USA","https://ke.usembassy.gov","2027 call closed 20 Apr 2026; next call expected about Feb 2027 for a 2028 start",null,null,"later","Tuition, stipend, airfare, insurance","Any","G","TOEFL and GRE after nomination","",0],
+["North America","Knight-Hennessy Scholars (Stanford)","USA","https://knight-hennessy.stanford.edu","Closed 6 Oct 2026; next opens about Jun 2027",null,null,"closed","Tuition, stipend, travel","Any Stanford graduate degree","U","","Needs a separate Stanford admission",0],
+["North America","Mastercard Foundation Scholars at Arizona State University","USA","https://mastercardfdn.asu.edu","Closed 27 Sep 2026; next about Sep 2027",null,null,"closed","Full","Selected master's","U","","GPA 3.5 or above",0],
+["North America","Vector Scholarship in AI","Canada","https://vectorinstitute.ai/programs/scholarship/","Nomination by an Ontario university; no direct application",null,null,"later","CAD 17,500 for one year. A top-up","AI master's in Ontario","F","","",0],
+// ---------- Australia & NZ ----------
+["Australia & NZ","Research Training Program and university research scholarships","Australia","https://www.monash.edu/graduate-research/study/scholarships","Monash round about 28 Feb 2027; ANU about 15 Apr","2026-12-12","2027-02-28","open","Fee offset, about AUD 41,000 a year, health cover. Rent comes from the stipend","Research master's (MPhil)","U","IELTS 6.5 or above","Needs a supervisor first. Most awards go to PhD applicants",0],
+["Australia & NZ","Australia Awards Africa","Australia","https://www.australiaawardsafrica.org","Last round 1 Feb to 30 Apr 2026",null,null,"no","Full","Development priority fields (not IT)","G","","Requires age 25+, five years of work experience and current employment",1],
+["Australia & NZ","Manaaki New Zealand Scholarships","New Zealand","https://www.nzscholarships.govt.nz","Kenya and the rest of Africa are not on the eligible list",null,null,"no","Full","Any","G","","",1],
+// ---------- Russia & Central Asia ----------
+["Russia & Central Asia","Russian Government Quota","Russia","https://education-in-russia.com","Reported deadline about 15 Jan 2027","2026-12-12","2027-01-15","open","Tuition, dormitory, small stipend","Any","G","","",0],
+["Russia & Central Asia","Open Doors Olympiad","Russia","https://od.globaluni.ru","Usually Oct–Jan","2026-12-12","2027-01-15","open","Free tuition through the government quota","CS, IT","G","","",0],
+["Russia & Central Asia","Nazarbayev University graduate scholarship","Kazakhstan","https://nu.edu.kz","Usually Jan–Mar","2027-01-05","2027-03-15","soon","Tuition, stipend","CS, engineering","U","","",0],
+// ---------- Worldwide ----------
+["Worldwide","Aga Khan Foundation International Scholarship Programme","Any country except the UK","https://the.akdn/en/international-scholarships","Next cycle opens early 2027; Kenya's deadline was 31 Mar last cycle","2027-01-15","2027-03-31","soon","Tuition and living costs as half grant, half loan. No travel","Any","F","","Kenya listed. Needs an admission offer, proven need and a guarantor",1],
+["Worldwide","Joint Japan/World Bank Graduate Scholarship","Several","https://www.worldbank.org/en/programs/scholarships","18 Jan–26 Feb and 29 Mar–21 May 2027",null,null,"no","Full","Development-related","F","","Requires three years of development work after the degree",1],
+["Worldwide","OPEC Fund Scholarship","Any","https://opecfund.org","Programme suspended for restructuring",null,null,"no","—","Development-related","F","","",1]
+].map(r=>({reg:r[0],name:r[1],cty:r[2],url:r[3],win:r[4],s:r[5],e:r[6],st:r[7],cov:r[8],fld:r[9],typ:{G:"Government",U:"University",F:"Foundation"}[r[10]],eng:r[11],note:r[12],ok:r[13]}));
 
-const REG=["All","Southeast Asia","East Asia","Middle East","Australia & NZ","Europe","Russia & Central Asia"];
-const STA=[["all","All"],["open","Open now"],["jan","Opens by Jan"],["spring","Opens Feb–Mar"],["later","Later in 2027"]];
-const LBL={open:"Open now",jan:"Opens by 31 Jan",spring:"Opens Feb–Mar",later:"Later in 2027"};
+const REG=["All","Middle East","East Asia","Southeast Asia","Africa","Europe","UK & Ireland","North America","Australia & NZ","Russia & Central Asia","Worldwide"];
+const STA=[["live","Open or opening"],["open","Open now"],["soon","Opening soon"],["later","Date to be confirmed"],["closed","Closed for 2027"],["no","Extra conditions"],["all","All"]];
+const LBL={open:"Open now",soon:"Opening soon",later:"Date to be confirmed",closed:"Closed for 2027",no:"Check eligibility"};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let st={reg:"All",sta:"all",q:"",cty:"",typ:""};
-try{Object.assign(st,JSON.parse(localStorage.getItem("fmf")||"{}"))}catch(e){}
+let st={reg:"All",sta:"live",q:"",cty:"",typ:""};
+try{Object.assign(st,JSON.parse(localStorage.getItem("fmf2")||"{}"))}catch(e){}
 
 const d=x=>{const[a,b,c]=x.split("-").map(Number);return new Date(a,b-1,c)};
-const t0=d("2026-12-12"),t1=d("2027-03-31"),span=t1-t0;
 const now=new Date();now.setHours(0,0,0,0);
+const fmt=x=>d(x).toLocaleDateString("en-GB",{day:"numeric",month:"short"});
+// status follows the calendar when a row has dates
+S.forEach(x=>{
+ x.k=x.st==="no"||x.st==="closed"?x.st:x.e&&d(x.e)<now?"closed":x.s&&x.e&&d(x.s)<=now?"open":x.s&&d(x.s)>now?"soon":x.st==="open"&&!x.e?"later":x.st;
+ x.left=x.e&&x.k==="open"?Math.round((d(x.e)-now)/864e5):null;
+});
+const live=x=>x.k==="open"||x.k==="soon";
+const t0=new Date(now),t1=new Date(now);t1.setDate(t1.getDate()+112);const span=t1-t0;
 const pct=x=>Math.max(0,Math.min(100,(x-t0)/span*100));
 
 // stats
-const n=k=>S.filter(x=>x.st===k).length;
-const soon=S.filter(x=>x.e&&d(x.e)>=now&&(d(x.e)-now)/864e5<=30).length;
+const n=k=>S.filter(x=>x.k===k).length;
+const soon=S.filter(x=>x.left!==null&&x.left<=30).length;
 document.getElementById("stats").innerHTML=
- `<div class="hot"><strong>${soon}</strong>close within 30 days</div><div><strong>${n("open")}</strong>open now</div><div><strong>${n("jan")}</strong>open by 31 January</div><div><strong>${n("spring")}</strong>open Feb–Mar</div><div><strong>${S.length}</strong>listed in total</div>`;
+ `<div class="hot"><strong>${soon}</strong>close within 30 days</div><div><strong>${n("open")}</strong>open now</div><div><strong>${n("soon")}</strong>opening soon</div><div><strong>${S.filter(x=>x.ok).length}</strong>checked on the official page</div><div><strong>${S.length}</strong>listed in total</div>`;
 
-// timeline
-document.getElementById("axis").innerHTML=["12 Dec","1 Jan","1 Feb","1 Mar","31 Mar"].map(x=>`<span>${x}</span>`).join("");
-const tl=S.filter(x=>x.e).sort((a,b)=>d(a.e)-d(b.e));
-const tpos=pct(now);
+// timeline: the next 16 weeks
+document.getElementById("tlh").textContent=`Deadlines in the next 16 weeks, to ${t1.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}`;
+document.getElementById("axis").innerHTML=[0,28,56,84,112].map(i=>{const x=new Date(now);x.setDate(x.getDate()+i);return `<span>${i?x.toLocaleDateString("en-GB",{day:"numeric",month:"short"}):"Today"}</span>`}).join("");
+const tl=S.filter(x=>x.e&&live(x)&&d(x.e)<=t1).sort((a,b)=>d(a.e)-d(b.e));
 document.getElementById("rows").innerHTML=tl.map(x=>{
- const a=pct(d(x.s)),b=pct(d(x.e)),hot=d(x.e)>=now&&(d(x.e)-now)/864e5<=30;
- return `<div class="row"><span title="${esc(x.name)}">${esc(x.name.replace(/ \(.*\)/,""))}</span><div class="track"><div class="bar${hot?" soon":""}" style="left:${a}%;width:${Math.max(1.5,b-a)}%"></div>${tpos>0&&tpos<100?`<div class="today" style="left:${tpos}%"></div>`:""}</div></div>`}).join("");
+ const a=pct(d(x.s)),b=pct(d(x.e)),hot=(d(x.e)-now)/864e5<=30;
+ return `<div class="row"><span title="${esc(x.name)}">${esc(x.name.replace(/ \(.*\)/,""))}</span><div class="track"><div class="bar${hot?" soon":""}" style="left:${a}%;width:${Math.max(1.5,b-a)}%" title="Closes ${fmt(x.e)}"></div></div><em>${fmt(x.e)}</em></div>`}).join("");
 
 // chips
 const chip=(id,val,lab,on)=>`<button class="chip" data-g="${id}" data-v="${esc(val)}" aria-pressed="${on}">${esc(lab)}</button>`;
@@ -231,23 +308,25 @@ function chips(){
 const cSel=document.getElementById("cty"),tSel=document.getElementById("typ");
 cSel.addEventListener("change",()=>{st.cty=cSel.value;render()});
 tSel.addEventListener("change",()=>{st.typ=tSel.value;render()});
+const ord=x=>"open soon later closed no".split(" ").indexOf(x.k)*1e6+(x.e?(d(x.e)-t0)/864e5:9e4);
 function render(){
  chips();
- try{localStorage.setItem("fmf",JSON.stringify(st))}catch(e){}
+ try{localStorage.setItem("fmf2",JSON.stringify(st))}catch(e){}
  const q=st.q.toLowerCase();
  const cs=[...new Set(S.filter(x=>st.reg==="All"||x.reg===st.reg).map(x=>x.cty))].sort();
  if(st.cty&&!cs.includes(st.cty))st.cty="";
  cSel.innerHTML='<option value="">All countries</option>'+cs.map(c=>`<option${c===st.cty?" selected":""}>${esc(c)}</option>`).join("");
  tSel.value=st.typ;
- const f=S.filter(x=>(st.reg==="All"||x.reg===st.reg)&&(st.sta==="all"||x.st===st.sta)&&(!st.cty||x.cty===st.cty)&&(!st.typ||x.typ===st.typ)&&(!q||(x.name+x.cty+x.fld+x.reg+x.typ).toLowerCase().includes(q)));
+ const f=S.filter(x=>(st.reg==="All"||x.reg===st.reg)&&(st.sta==="all"||(st.sta==="live"?live(x):x.k===st.sta))&&(!st.cty||x.cty===st.cty)&&(!st.typ||x.typ===st.typ)&&(!q||(x.name+x.cty+x.fld+x.reg+x.typ+x.cov+x.note).toLowerCase().includes(q)));
  document.getElementById("count").textContent=`Showing ${f.length} of ${S.length}`;
  const regs=REG.slice(1).filter(r=>f.some(x=>x.reg===r));
  document.getElementById("out").innerHTML=regs.length?regs.map(r=>{
-  const it=f.filter(x=>x.reg===r).sort((a,b)=>"ojsl".indexOf(a.st[0])-"ojsl".indexOf(b.st[0]));
+  const it=f.filter(x=>x.reg===r).sort((a,b)=>ord(a)-ord(b));
   return `<section class="region"><h2>${esc(r)}</h2><p>${it.length} scholarship${it.length>1?"s":""} in ${[...new Set(it.map(x=>x.cty))].map(esc).join(", ")}</p><div class="grid">${it.map(x=>`
-   <article class="card"><span class="tag ${x.st}">${LBL[x.st]}</span><h4>${esc(x.name)}</h4><div class="c">${esc(x.cty)} · ${esc(x.typ)}</div>
-   <dl><dt>When</dt><dd>${esc(x.win)}</dd><dt>Covers</dt><dd>${esc(x.cov)}</dd><dt>Fields</dt><dd>${esc(x.fld)}</dd></dl>
-   <a class="go" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.url.replace(/^https?:\/\//,"").replace(/\/$/,""))} ↗</a></article>`).join("")}</div></section>`}).join("")
+   <article class="card"><span class="tag ${x.k}">${LBL[x.k]}${x.left!==null?` · ${x.left===0?"closes today":x.left+" day"+(x.left>1?"s":"")+" left"}`:""}</span><h3>${esc(x.name)}</h3><div class="c">${esc(x.cty)} · ${esc(x.typ)}</div>
+   <dl><dt>When</dt><dd>${esc(x.win)}</dd><dt>Covers</dt><dd>${esc(x.cov)}</dd><dt>Fields</dt><dd>${esc(x.fld)}</dd>${x.eng?`<dt>English</dt><dd>${esc(x.eng)}</dd>`:""}${x.note?`<dt>Note</dt><dd>${esc(x.note)}</dd>`:""}</dl>
+   <div class="src ${x.ok?"y":""}">${x.ok?"Checked on the official page, 25 Dec 2026":"Estimated from past cycles or secondary sources"}</div>
+   <a class="go" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.url.replace(/^https?:\/\/(www\.)?/,"").split(/[/?]/)[0])} ↗</a></article>`).join("")}</div></section>`}).join("")
   :`<div class="empty">Nothing matches these filters. Try a broader region or clear the search.</div>`;
 }
 document.addEventListener("click",e=>{const b=e.target.closest("button.chip");if(!b)return;st[b.dataset.g]=b.dataset.v;render()});
